@@ -2421,18 +2421,9 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "2. Dez. 2026, 03:16 Uhr";
+const SNAP_DATE = "2. Dez. 2026, 05:24 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
-  {
-    journal:"Epidemiol Psychiatr Sci", year:"2026", pmid:"43116442",
-    author:"Wang J et al.", pubdate:"01.12.2026",
-    added:"01.12.2026",
-    title:"Psychische Belastung in Kanada stieg 2012–2022 um Kontext, nicht Demografie",
-    sum:"Vergleich bundesweiter Surveys 2012 und 2022 (n=25.113 bzw. 9.861) zur Entwicklung subjektiver, objektiver und ausgedrückter Behandlungsbedarfe mit Zerlegungsanalyse.",
-    result:"Wahrgenommener Bedarf von 17,4 % auf 24,0 %, objektiver Bedarf von 19,2 % auf 27,5 %, Behandlungsnutzung von 10,8 % auf 16,6 % gestiegen. Zuwächse nicht durch demografische oder sozioökonomische Verschiebungen erklärbar, sondern durch veränderte Kontextbedingungen – unterstreicht Bedeutung sozialer Determinanten.",
-    transfer:"Vergleichbarer Sozialversicherungskontext, relevante Methode für deutsche Trendanalysen"
-  },
   {
     journal:"JMIR Form Res", year:"2026", pmid:"43117913",
     author:"Apeldoorn JSP et al.", pubdate:"01.12.2026",
@@ -2452,13 +2443,13 @@ const STUDIES = [
     transfer:"Europäische Daten aus 35 Ländern, direkt übertragbar auf deutsche Arbeitsbedingungen"
   },
   {
-    journal:"BMC Psychiatry", year:"2026", pmid:"43114241",
-    author:"Cahill L et al.", pubdate:"09.09.2026",
+    journal:"Epidemiol Psychiatr Sci", year:"2026", pmid:"43116442",
+    author:"Wang J et al.", pubdate:"01.12.2026",
     added:"01.12.2026",
-    title:"Geschlechtsminderheitenstress und psychische Belastung bei trans Jugendlichen in Großbritannien",
-    sum:"Querschnittstudie mit 5.856 trans und geschlechtsdiversen Personen (13–24 Jahre) im UK zu psychischen Symptomen, Diskriminierungserfahrungen und schützenden Faktoren.",
-    result:"67,6 % mit wahrscheinlicher Depression, 73,8 % mit Angststörung, 66,5 % mit Suizidgedanken, 68,6 % mit Selbstverletzung. Konversionspraktiken zeigten stärkste Assoziation mit Suizidversuchen. Gemeinschaftliche Unterstützung und LGBTQ+-affirmierende Räume waren konsistent protektiv – eine vermeidbare Krise mit identifizierbaren Lösungsansätzen.",
-    transfer:"UK-Daten, relevante Erkenntnisse für Schulen und Versorgung vulnerable Gruppen"
+    title:"Psychische Belastung in Kanada stieg 2012–2022 um Kontext, nicht Demografie",
+    sum:"Vergleich bundesweiter Surveys 2012 und 2022 (n=25.113 bzw. 9.861) zur Entwicklung subjektiver, objektiver und ausgedrückter Behandlungsbedarfe mit Zerlegungsanalyse.",
+    result:"Wahrgenommener Bedarf von 17,4 % auf 24,0 %, objektiver Bedarf von 19,2 % auf 27,5 %, Behandlungsnutzung von 10,8 % auf 16,6 % gestiegen. Zuwächse nicht durch demografische oder sozioökonomische Verschiebungen erklärbar, sondern durch veränderte Kontextbedingungen – unterstreicht Bedeutung sozialer Determinanten.",
+    transfer:"Vergleichbarer Sozialversicherungskontext, relevante Methode für deutsche Trendanalysen"
   },
   {
     journal:"BMC Psychol", year:"2026", pmid:"43114597",
@@ -2468,6 +2459,24 @@ const STUDIES = [
     sum:"Querschnittsurvey mit erwerbstätigen Personen mit (n=?) und ohne Post-COVID-Symptome (Taiwan) zu psychischer Belastung, Angst, Schlafstörungen und Arbeitsfähigkeit.",
     result:"Personen mit Post-COVID-Symptomen zeigten Lebensqualität um 13,9 Punkte niedriger, höhere Angst-Scores, stärkere Schlafstörungen und Work Ability Index um 3,3 Punkte reduziert – psychische Gesundheit als relevanter Aspekt der Post-COVID-Nachsorge.",
     transfer:"Taiwan, aber Symptommuster und psychische Belastung international vergleichbar"
+  },
+  {
+    journal:"BMC Psychiatry", year:"2026", pmid:"43114241",
+    author:"Cahill L et al.", pubdate:"09.09.2026",
+    added:"01.12.2026",
+    title:"Geschlechtsminderheitenstress und psychische Belastung bei trans Jugendlichen in Großbritannien",
+    sum:"Querschnittstudie mit 5.856 trans und geschlechtsdiversen Personen (13–24 Jahre) im UK zu psychischen Symptomen, Diskriminierungserfahrungen und schützenden Faktoren.",
+    result:"67,6 % mit wahrscheinlicher Depression, 73,8 % mit Angststörung, 66,5 % mit Suizidgedanken, 68,6 % mit Selbstverletzung. Konversionspraktiken zeigten stärkste Assoziation mit Suizidversuchen. Gemeinschaftliche Unterstützung und LGBTQ+-affirmierende Räume waren konsistent protektiv – eine vermeidbare Krise mit identifizierbaren Lösungsansätzen.",
+    transfer:"UK-Daten, relevante Erkenntnisse für Schulen und Versorgung vulnerable Gruppen"
+  },
+  {
+    journal:"Int J Equity Health", year:"2026", pmid:"43114374",
+    author:"Martins RM et al.", pubdate:"09.09.2026",
+    added:"01.12.2026",
+    title:"Schwarze Frauen in der Wissenschaft: Doppelte Benachteiligung verstärkt Depressionslast",
+    sum:"In einer Online-Befragung von 3.857 brasilianischen Akademiker*innen wurde untersucht, wie sich die Schnittmengen von Geschlecht und Rasse auf depressive Symptome auswirken.",
+    result:"57,1 % der schwarzen Frauen hatten Depressionssymptome über dem klinischen Schwellwert, gegenüber 45,3 % der weißen Frauen, 35,4 % der schwarzen Männer und 32,9 % der weißen Männer. Schwarze Frauen hatten eine zweifach höhere Wahrscheinlichkeit als weiße Männer, ein vermutetes Depressionsdiagnose-Kriterium zu erfüllen. Die Ergebnisse deuten auf intersektionale Vulnerabilität hin, die durch strukturelle Barrieren in akademischen Settings verschärft wird.",
+    transfer:"Brasilien, aber Intersektionalität als universelles Versorgungsprinzip relevant"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2482,7 +2491,7 @@ const RADAR_FRISTEN = [["2026-12-31", "2026-12-11"], ["2027-01-20"], ["2027-01-0
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "01.12.2026";
+const ZUL_STAND = "02.12.2026";
 const ZUL_EIGENE = 2;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
