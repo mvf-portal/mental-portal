@@ -2421,62 +2421,71 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "13. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "14. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Eur Arch Psychiatry Clin Neurosci", year:"2026", pmid:"43167420",
-    author:"Vergara Nieto ÁA et al.", pubdate:"11.12.2026",
-    added:"10.12.2026",
-    title:"Bewegung bei Depression: Cochrane findet geringe bis sehr geringe Effekte, Mechanismen unklar",
-    sum:"Narrative Übersicht von 98 Quellen (2020–2026) zu Effekten von Ausdauer-, Kraft-, kombiniertem und hochintensivem Intervalltraining auf depressive Symptome.",
-    result:"Cochrane-Update 2026: Bewegung kann Symptome reduzieren (57 Studien, SMD=−0,67, 95% KI −0,82 bis −0,52; niedrig-sicher), kleinerer Effekt bei niedrigem Bias (SMD=−0,46). Kein Unterschied zu Psychotherapie (10 Studien; mittel-sicher) oder Pharmakotherapie (5 Studien; niedrig-sicher). Nur 1 von 218 Netzwerk-Metaanalyse-Studien erfüllte Cochrane-Kriterien für niedriges Bias. Mechanismen (HPA-Achse, BDNF, Neuroimmunologie) in Humanen nur periphere Biomarker, Kausalität ungezeigt.",
-    transfer:"Internationale Evidenz; Übertragbarkeit für Deutschland aufgrund hoher Bias-Risiken begrenzt, Guidelines empfehlen unter Monitorung als Option"
+    journal:"Drug Alcohol Rev", year:"2027", pmid:"43140322",
+    author:"Tap SC et al.", pubdate:"Jan. 2027",
+    added:"05.12.2026",
+    title:"Niederländische Suchtfachkräfte offen für psychedelisch-assistierte Therapie, fordern aber Evidenz und Standards",
+    sum:"Niederländische Querschnittsstudie mit Online-Survey (n=199) und Interviews (n=15) zu Haltungen von Suchtfachkräften gegenüber psychedelisch-assistierter Therapie (PAT) bei Substanzstörungen.",
+    result:"Fachkräfte berichteten moderat positive Haltungen (M=3,81, SD=0,85) bei niedriger Selbsteinschätzung ihres Wissens (M=2,28, SD=1,12). Das Modell erklärte 68% der Varianz; Risikokompetenz, persönliche psychedelische Erfahrung und wahrgenommene Organisationsunterstützung waren die stärksten Prädiktoren. Fachkräfte machten Implementierung von stärkerer Evidenz, standardisierter Ausbildung und klaren Eligibilitätskriterien abhängig.",
+    transfer:"Niederlande, vergleichbares Suchtversorgungssystem; Implementierungsbarrieren gelten europaweit."
   },
   {
-    journal:"N Z Med J", year:"2026", pmid:"43165793",
-    author:"Mathias K et al.", pubdate:"11.12.2026",
-    added:"10.12.2026",
-    title:"Jugendseelengesundheit in Neuseeland: Nur 0,9% der Forschungsmittel, Priorisierung fehlt",
-    sum:"Portfolioanalyse aller Forschungsförderungen zu Jugendseelsorge und Substanzschaden in Neuseeland 2010–2023, 58 erfolgreiche Anträge analysiert.",
-    result:"Jugendseelengesundheit erhielt 0,9% aller Gesundheitsforschungsmittel. 87,8% der Mittel gingen an Epidemiologie (32,6%), Neurowissenschaft/Entwicklung (11,5%), neue Technologien/Behandlungen (29,5%), novel intervention (14,3%). Null Mittel für Translation, Implementation oder transdiagnostisches staging. Nur 3 von 58 Studien beschrieben Jugendbeteiligung in Design/Umsetzung. Prioritätsrahmen fehlt; Evidence-Gaps nicht systematisch adressiert.",
-    transfer:"Neuseeland; Deutschland hat ähnlich kleine Mittelallokation für Jugendseelsorge, Partizipation gering, Mangel an Versorgungsforschung evident"
-  },
-  {
-    journal:"Womens Health (Lond)", year:"2026", pmid:"43155447",
-    author:"Thompson C et al.", pubdate:"08.12.2026",
-    added:"09.12.2026",
-    title:"Autistische Frauen in Perinatalmedizin: Politiklücken und fragmentierte Versorgung im UK",
-    sum:"Dokumentenanalyse von UK-Richtlinien und Leitfäden zur Versorgung autistischer Frauen in der Perinatalperiode (Suche Jan 2019–Dez 2024, 26 Dokumente analysiert).",
-    result:"Keine Politiken zur spezifischen Versorgung autistischer Frauen gefunden. 65,4% der Dokumente waren Blogs/Erfahrungsberichte (N=17), 11,5% Politiken, 11,5% Empfehlungen, 7,7% Bücher, 3,4% Regierungsbericht. Drei Themen: Erfahrungen autistischer Frauen, Versorgungsbarrieren, Verbesserungsvorschläge. Fragmentierung und Mangel an Politiken für eine spezialisierte perinatale Versorgung evident.",
-    transfer:"UK-NHS; deutsche Perinatalversorgung hat vergleichbare Fragmentierung bei Neurodivergenz, kein systematisches Screening autistischer Frauen"
-  },
-  {
-    journal:"J Affect Disord", year:"2027", pmid:"43051377",
-    author:"Rowland T et al.", pubdate:"15.02.2027",
-    added:"18.11.2026",
-    title:"Erhöhte Stimmung bei Jugendlichen mit Depression: schlechtere Prognose, kein Einfluss auf Übergänge",
-    sum:"Sekundäranalyse von 219 Jugendlichen mit unipolarer Depression aus der europäischen MILESTONE-Kohortenstudie zum Effekt von Stimmungsinstabilität und erhöhter Stimmung auf Outcomes und Transition in die Erwachsenenseelsorge.",
-    result:"Erhöhte Stimmung bei Baseline, nicht Stimmungsinstabilität, sagte schlechtere psychische Gesundheit bei 24-Monats-Follow-up voraus (β=0,186, p=0,018; in imputierten Daten p=0,038). Weder erhöhte Stimmung noch Stimmungsinstabilität sagten Transition zu AMHS voraus. Kliniker sollten diese Symptome monitoren, die aber kein Kriterium für Übergänge bilden.",
-    transfer:"Großbritannien, Niederlande, Kroatien, Italien, Frankreich, Deutschland – europäisches Versorgungssystem mit ähnlichen Übergängen"
-  },
-  {
-    journal:"Soc Sci Med", year:"2026", pmid:"43050911",
-    author:"Pedersen PV", pubdate:"17.11.2026",
-    added:"18.11.2026",
-    title:"Palliativversorgung bei Obdachlosigkeit und Sucht: Fragmentierte Übergänge, Vertrauensabhängigkeit, Versorgungskollaps",
-    sum:"Ethnographische Feldstudie und Interviews mit Pflegekräften in Dänemark zur Erkennung und Bewertung palliativer Bedarfe bei Menschen mit schwerem Substanzgebrauch und Obdachlosigkeit.",
-    result:"Pflegekräfte kämpften mit Deteriorationserkennung bei Multimorbidität und unsicheren Krankheitsverläufen. Versorgungserkennung verband sich auf Vertrauensbeziehungen; ohne Vertrauen fragmentierten Careographies. Pflegekräfte leisteten Advokacy-Arbeit gegen ungleiche klinische Autorität; Übergänge kollabieerten, wenn Verantwortung fragmentiert war. Schätzungen zu Transitions-Erfolgsquoten nicht genannt, aber Versorgungsbruch als Norm beschrieben.",
-    transfer:"Dänemark; strukturelle Parallelität zu Deutschland bei marginalisierter Versorgung, Spannungen zwischen Suchtmedizin und Palliativ-/Psychiatrie"
-  },
-  {
-    journal:"Subst Abuse Treat Prev Policy", year:"2026", pmid:"43167810",
-    author:"Trang NT et al.", pubdate:"19.09.2026",
+    journal:"PLoS One", year:"2026", pmid:"43171380",
+    author:"Kelly Dos Santos I et al.", pubdate:"11.12.2026",
     added:"11.12.2026",
-    title:"Laienmitarbeiter in der Drogenversorgung: Psychosoziale Interventionen zeigen inkonsistente Effekte",
-    sum:"Systematische Übersicht von 13 Studien zu psychosozialen Interventionen durch Laienmitarbeiter außerhalb von Fachkliniken für Menschen mit illegalem Drogengebrauch.",
-    result:"Substanzkonsum verbesserte sich in den meisten Studien signifikant; psychische Effekte erreichten selten Signifikanz. Nur 3 von 6 qualitativ hochwertigen Vergleichstests zeigten statistisch signifikante zusätzliche Effekte durch Laienmitarbeiter (p=0,015; p=0,03). Positive Befunde konzentrierten sich auf strukturierte Kurzinterventionen mit Schadensminderung. Die Evidenz für spezifische Laienmitarbeiter-Effekte bleibt inkonsistent und klein.",
-    transfer:"USA, teilweise LMIC; Modell der außerklinischen Versorgung mit Peers existiert auch in Deutschland, Effektivität unzureichend belegt"
+    title:"Digitale Technologien für Übergänge in der Demenzversorgung: Scoping-Review-Protokoll",
+    sum:"Protokoll einer systematischen Scoping Review zur Nutzung und Implementierung digitaler Technologien für Übergänge zwischen Versorgungssettings (z. B. Krankenhaus zu Gemeinde) bei Demenz gemäß Joanna Briggs Institute Methodik.",
+    result:"Protokoll registriert im Open Science Framework (https://osf.io/rw3vz/). Geplante Synthese wird Typen digitaler Technologien, Übergangskontexte, Implementierungsansätze sowie Barrieren und Förderfaktoren für die Adoption identifizieren.",
+    transfer:"Kanadische Institution, vergleichbare Versorgungsübergänge; Fokus auf Schnittstellen relevant für deutsches System."
+  },
+  {
+    journal:"Eur J Psychotraumatol", year:"2026", pmid:"43165882",
+    author:"Lawry LL et al.", pubdate:"10.12.2026",
+    added:"10.12.2026",
+    title:"Ukraine nach Kriegsbeginn: 50% depressive, 44% Angstsymptome, 23% schwerer Substanzkonsum, Frauen mit Sexualgewalt 20x höheres Suizidrisiko",
+    sum:"Bevölkerungsrepräsentative Querschnittstudie in 20 ukrainischen Oblastern mit 4.228 Haushaltsinterviews zur Prävalenz psychischer Symptome, Substanzkonsum und Suizidalität nach russischer Invasion Februar 2022.",
+    result:"Screening-positive Raten: Depression 50,4% (95%-KI 48,0-52,7%), Angststörung 43,8% (95%-KI 41,3-46,3%), PTSD bei lebenslanger Sexualgewalt-Exposition 29,8% (95%-KI 21,8-37,8%), bei Schädel-Hirn-Trauma 29,3% (95%-KI 23,8-34,7%), bei Kombination 37,7% (95%-KI 29,7-46,0%). Schwerer Substanzkonsum 22,9% (95%-KI 20,9-24,9%), höher bei Männern. Frauen mit Sexualgewalt-Exposition: 20-fach erhöhtes Suizidversuchsrisiko.",
+    transfer:"Ukrainische Bevölkerungsdaten; Versorgungsbefund für Länder mit Kriegsbelastung relevant, nicht auf Deutschland übertragbar."
+  },
+  {
+    journal:"Z Psychosom Med Psychother", year:"2026", pmid:"43168382",
+    author:"Seidler D et al.", pubdate:"Dez. 2026",
+    added:"11.12.2026",
+    title:"Stationäre Depressionsbehandlung wirkt auch mit Persönlichkeitsstörungen, emotional-instabile Fälle zeigen weniger Besserung",
+    sum:"Deutsche Multicenter-Studie an 15 psychosomatischen Kliniken zur Wirksamkeit stationärer psychodynamischer Psychotherapie bei Depression mit verschiedenen komorbiden Persönlichkeitsstörungen (N=377 Frauen).",
+    result:"Patientinnen mit und ohne komorbide Persönlichkeitsstörung profitierten signifikant von stationärer Therapie. Patientinnen mit emotional-instabiler Persönlichkeitsstörung zeigten bei Entlassung die höchste Symptomschwere und das niedrigste Integrationsniveau in der Persönlichkeitsorganisation bei Aufnahme mit dem geringsten Zuwachs.",
+    transfer:"Deutsche Daten, direkt auf deutsche stationäre Psychotherapie übertragbar."
+  },
+  {
+    journal:"Soc Sci Med", year:"2026", pmid:"43002997",
+    author:"Warnock R et al.", pubdate:"05.11.2026",
+    added:"09.11.2026",
+    title:"Neurodivergente Kinder in Notunterkünften: Sensorische Überbelastung, Entwicklungsregression, Selbstverletzungen, Familienzerfall",
+    sum:"Qualitative Analyse von 280 Reaktionen aus einer 2025 UK-weiten Evidenzerhebung mit Eltern und Fachkräften zu psychischen und physischen Auswirkungen von Notunterkünften auf obdachlose neurodivergente Kinder und ihre Familien.",
+    result:"Chronische Unvorhersehbarkeit, räumliche Enge und Umwelthazarde verschärften bei neurodivergenten Kindern (Autismus, ADHS) bestehende Erkrankungen: sensorische Überbelastung führte zu Entwicklungsregression, Schlafstörungen, Mangelernährung, emotionaler Dysregulation. Erhöhte Risiken für Selbstverletzung und Verletzungen erforderten teilweise Familientrennungen. Auswirkungen auf Geschwister und Eltern (viele selbst neurodivergent) benannt.",
+    transfer:"Großbritannien; Erkenntnisse zu Neurodiversität und Wohnungslosigkeit gelten für europäische Länder mit ähnlichen Notunterkunftssystemen."
+  },
+  {
+    journal:"BMC Psychiatry", year:"2026", pmid:"43167660",
+    author:"McLernon S et al.", pubdate:"21.09.2026",
+    added:"10.12.2026",
+    title:"Routine Outcome Monitoring in der stationären Rehabilitation: Machbarkeitsstudie zeigt niedrige Adhärenz",
+    sum:"Feasibility-Studie zur Implementierung von DIALOG+ (Routine-Outcome-Monitoring) auf psychiatrischen Rehabilitationsstationen im englischen NHS mit 17 geschulten Mitarbeitern und 8 Patienten über fünf Monate.",
+    result:"Mitarbeiterschulung war durchführbar, Patientenrekrutierungsquote verfehlte Erfolgskriterien; nur 1,9 von 10 angestrebten DIALOG+-Sitzungen wurden abgeschlossen, 4 von 8 Patienten führten mehr als eine Messung durch. Hauptbarrieren: unzureichende Adhärenz und fehlende Integration in multiprofessionelle Teambesprechungen.",
+    transfer:"UK-NHS; Erkenntnisse zu Implementierungsbarrieren gelten für vergleichbare europäische Systeme mit Teamstrukturen."
+  },
+  {
+    journal:"J Child Adolesc Ment Health", year:"2025", pmid:"43164683",
+    author:"Wilson M et al.", pubdate:"15.09.2025",
+    added:"10.12.2026",
+    title:"USA: Depressionsdiagnosen bei Jugendlichen von 8,9% auf 11,4% gestiegen, Angststörungen von 14% auf 50%, Suizidalität von 6% auf 23%",
+    sum:"Elektronische Gesundheitsakten aus großem US-Gesundheitssystem (n=133.753, 12-18 Jahre) zu Prävalenztrends von Depressionsdiagnosen und psychiatrischer Komorbiditäten über vier Generationen (Geburtsjahre 1985-2002).",
+    result:"Prävalenz Depressionsdiagnose stieg von 8,9% auf 11,4%. Über 60% mit Depressionsdiagnose hatten komorbide psychiatrische Diagnosen, besonders Neurentwicklungs- und Angststörungen. Komorbiditäten insgesamt gestiegen, besonders Angststörungen (14% auf 50%) und Suizidverhalten (6% auf 23%), bei beiden Geschlechtern. Jungen: Substanzstörungen von 11% auf 18%. Acht Komorbiditäten zeigten Generationseffekte (Verhaltensstörungen stärker früher, Suizidalität stärker später).",
+    transfer:"USA, elektronische Klinikdaten; Muster psychiatrischer Komplexität relevant für Versorgungsplanung weltweit."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2501,7 +2510,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "13.12.2026";
+const NEWS_STAND = "14.12.2026";
 const NEWS = [
   {titel:"Angststörungen bei Mädchen um 53 Prozent gestiegen: DAK-Kinderreport 2025", datum:"2026-12-03", url:"https://www.monitor-versorgungsforschung.de/news/angststoerungen-bei-maedchen-um-53-prozent-gestiegen-dak-kinderreport-2025/"},
   {titel:"DPtV begrüßt Pläne zur eigenen Bedarfsplanung für Kinderpsychotherapie", datum:"2026-11-18", url:"https://www.monitor-versorgungsforschung.de/news/dptv-begruesst-plaene-zur-eigenen-bedarfsplanung-fuer-kinderpsychotherapie/"},
@@ -2512,6 +2521,7 @@ const NEWS = [
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
   {titel:"Prävention miteinander stärken / BPtK legt 20-Punkte-Plan zur Stärkung der psychischen Gesundheit vor", datum:"2026-12-11", url:"https://www.presseportal.de/pm/174442/6408351", quelle:"presseportal.de"},
+  {titel:"Stille Routine – Wie Ärzte und Psychotherapeuten KI-Chatbots im Berufsalltag einsetzen", datum:"2026-12-10", url:"http://idw-online.de/de/news882497", quelle:"idw"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 
