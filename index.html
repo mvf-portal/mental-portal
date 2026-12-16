@@ -2421,7 +2421,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "16. Dez. 2026, 03:17 Uhr";
+const SNAP_DATE = "16. Dez. 2026, 05:24 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2432,15 +2432,6 @@ const STUDIES = [
     sum:"Qualitative Studie mit 21 semi-strukturierten Interviews bei jungen Erwachsenen in China und Großbritannien zur Frage, wie sie psychische Belastung deuten und welche Faktoren ihre Hilfe-Inanspruchnahme beeinflussen.",
     result:"Teilnehmer beschrieben eine verschwimmende Grenze zwischen psychischer Gesundheit und Krankheit (»In-between-Position«); mentale Belastung wurde häufig wirtschaftlicher Unsicherheit, Beschäftigungschallengen und sozialen Erwartungen zugeordnet. Dies führte zu Widerstand gegen diagnostische Labels und Präferenz für informelle Unterstützung außerhalb des Gesundheitswesens. Die Befunde zeigen, dass niedrige formale Hilfe-Inanspruchnahme nicht primär durch Stigma, sondern durch abweichende Deutungsmuster erklärt wird.",
     transfer:"UK und China; qualitative Erkenntnisse zur Versorgungslücke zwischen Selbstverstehen und medizinischer Klassifikation sind kulturübergreifend relevant"
-  },
-  {
-    journal:"Lakartidningen", year:"2026", pmid:"43152474",
-    author:"Ludvigsson M", pubdate:"08.12.2026",
-    added:"08.12.2026",
-    title:"Schweden aktualisiert Leitlinien für bessere psychiatrische Versorgung älterer Menschen",
-    sum:"Kommentar zu den überarbeiteten schwedischen Leitlinien für Alterspsychiatrie 2026 und Analyse der Versorgungslücken für ältere Menschen mit psychischen Erkrankungen.",
-    result:"Ältere Menschen mit psychischen Erkrankungen erhalten seltener Zugang zu spezialisierter psychiatrischer Versorgung und psychologischer Behandlung, obwohl Wirksamkeitsnachweise vorliegen. Die überarbeiteten Leitlinien adressieren diese Lücke mit neuen Kapiteln zu Demenz, Sucht, kognitiven Beeinträchtigungen, palliativer Versorgung und individualisierten Behandlungsansätzen.",
-    transfer:"Schweden, Gesundheitssystem ähnlich deutschsprachigem Raum; Alterspsychiatrie-Lücke ist vergleichbar"
   },
   {
     journal:"Z Psychosom Med Psychother", year:"2026", pmid:"43168389",
@@ -2461,6 +2452,15 @@ const STUDIES = [
     transfer:"Italien, europäische Sozialversicherung; Pandemie-Naturexperiment zeigt generationsübergreifende Belastungskaskade im Regelsystem"
   },
   {
+    journal:"Lakartidningen", year:"2026", pmid:"43152474",
+    author:"Ludvigsson M", pubdate:"08.12.2026",
+    added:"08.12.2026",
+    title:"Schweden aktualisiert Leitlinien für bessere psychiatrische Versorgung älterer Menschen",
+    sum:"Kommentar zu den überarbeiteten schwedischen Leitlinien für Alterspsychiatrie 2026 und Analyse der Versorgungslücken für ältere Menschen mit psychischen Erkrankungen.",
+    result:"Ältere Menschen mit psychischen Erkrankungen erhalten seltener Zugang zu spezialisierter psychiatrischer Versorgung und psychologischer Behandlung, obwohl Wirksamkeitsnachweise vorliegen. Die überarbeiteten Leitlinien adressieren diese Lücke mit neuen Kapiteln zu Demenz, Sucht, kognitiven Beeinträchtigungen, palliativer Versorgung und individualisierten Behandlungsansätzen.",
+    transfer:"Schweden, Gesundheitssystem ähnlich deutschsprachigem Raum; Alterspsychiatrie-Lücke ist vergleichbar"
+  },
+  {
     journal:"Health Qual Life Outcomes", year:"2026", pmid:"43150287",
     author:"Hanzlová R et al.", pubdate:"11.09.2026",
     added:"08.12.2026",
@@ -2468,6 +2468,15 @@ const STUDIES = [
     sum:"Psychometrische Validierungsstudie zum SWEMWBS an 13.739 tschechischen Schülern über drei Erhebungswellen (2023–2025), Test auf longitudinale Messinvarianz mittels konfirmatorischer Faktorenanalyse.",
     result:"Volle strikte Messinvarianz nachgewiesen; Vergleiche zwischen CFI, RMSEA und SRMR über nested Models zeigten keine relevanten Unterschiede (alle unter empfohlenen Schwellen). Latente Mittelwertvergleiche zeigten kleine, konsistente Steigerung des psychischen Wohlbefindens 2023–2025. Die Skala kann verlässlich zur Verfolgung von Trends im Heranwachsendenalter eingesetzt werden.",
     transfer:"AUSSCHLUSS: Reine Fragebogenevalidierung ohne Versorgungsbezug und ohne benanntes Versorgungsergebnis"
+  },
+  {
+    journal:"Compr Psychiatry", year:"2026", pmid:"42970962",
+    author:"Dominick N et al.", pubdate:"29.10.2026",
+    added:"02.11.2026",
+    title:"Unterschiedliche kognitive Muster bei Spielsucht, Glücksspielstörung und Alkoholabhängigkeit",
+    sum:"Deutsche Vergleichsstudie zu impliziten Kognitionen und Entscheidungsverhalten bei 103 Patienten mit Internetspielstörung, Glücksspielstörung oder Alkoholvergiftungsstörung sowie 40 gesunden Kontrollpersonen.",
+    result:"Patienten mit Internetspielstörung zeigten signifikant stärkere positive implizite Assoziationen mit spielbezogenen Hinweisen als andere Gruppen (p &lt; 0,05). Bei Glücksspielstörung war die Entscheidungsfähigkeit stark beeinträchtigt (niedrigere Profite, weniger vorteilhafte Entscheidungen, p &lt; 0,05), was auf störungsspezifische kognitiven Muster hindeutet.",
+    transfer:"Deutsche Studie, Versorgungsdaten aus Fachkliniken, direkt anwendbar auf Behandlungsansätze."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2482,7 +2491,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "15.12.2026";
+const ZUL_STAND = "16.12.2026";
 const ZUL_EIGENE = 2;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
