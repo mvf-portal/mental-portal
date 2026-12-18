@@ -1,35 +1,35 @@
 {
  "hub": "Knowledge-Hub Psychische Gesundheit",
  "domain": "mental.m-vf.de",
- "datum": "2026-12-17",
+ "datum": "2026-12-18",
  "stand": "terminiert",
- "titel": "MVF Mental-Newsletter 17.12.2026",
- "betreff": "Neueste Studien - Psychische Gesundheit – 17. Dezember 2026",
+ "titel": "MVF Mental-Newsletter 18.12.2026",
+ "betreff": "Neueste Studien - Psychische Gesundheit – 18. Dezember 2026",
  "anzahl": 6,
  "pmids": [
-  "43173405",
-  "43167655",
-  "43165400",
-  "43165355",
-  "43161837",
-  "43116749"
+  "43182681",
+  "43181902",
+  "43181075",
+  "43181074",
+  "43085337",
+  "42994294"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100657",
- "termin_utc": "2026-12-17T09:00:00+00:00",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100678",
+ "termin_utc": "2026-12-18T09:00:00+00:00",
  "empfaenger": 10,
  "listengroesse": 5844,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 136,
-  "pool": 46,
+  "bekannt": 134,
+  "pool": 45,
   "gewaehlt": 6,
   "neu": 6
  },
  "rubriken": {
   "radar": "e36f1e297e81dc49",
-  "news": "3fab66b6fe6ba44b",
+  "news": "1ddb63e883204dae",
   "zulassungen": "ab121c821d775db1"
  }
 }
