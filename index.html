@@ -2421,62 +2421,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "18. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "19. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Nurs Crit Care", year:"2027", pmid:"43182681",
-    author:"Johnson GU et al.", pubdate:"Jan. 2027",
-    added:"14.12.2026",
-    title:"Verlorene Kontinuität: Delir-Management bei Verlegung von Intensivstation auf Normalstation",
-    sum:"Eine Rapid Review untersuchte die Kontinuität von Delir-Erfassung, Behandlung und Kommunikation beim Übergang von der Intensivstation auf normale Stationen bei erwachsenen ICU-Überlebenden.",
-    result:"Antipsychotika für ICU-Delir wurden bei Verlegung in 44–57 % der Fälle fortgesetzt, aber 64–90 % dieser Fortsetzungen widersprachen der letzten dokumentierten Delir- oder Sedierungsbewertung. Strukturierte Kommunikation über Delir-Status, Behandlungsbegründung oder nicht-medikamentöse Strategien wurde selten berichtet.",
-    transfer:"Großbritannien, europäisches NHS-System, vergleichbare Übergangsproblematik"
+    journal:"Lancet Psychiatry", year:"2026", pmid:"43126172",
+    author:"Morrison AP et al.", pubdate:"02.12.2026",
+    added:"02.12.2026", doi:"10.1016/S2215-0366(26)00335-4",
+    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
+    title:"Remote psychosoziale Interventionen bei Suizidkrise: kein Vorteil zur Prävention von Hospitalisierung",
+    sum:"Adaptive britische Studie mit 954 Personen mit Psychose, Bipolarer Störung oder Depression und suizidaler Krise in Krisendiensten; testete drei remote psychosoziale Interventionen (SAFETEL, PREVAIL, BrighterSide-App) gegen Standardbehandlung über 6 Monate.",
+    result:"Keine der drei Interventionen reduzierte psychiatrische Hospitalisierungen signifikant: SAFETEL (adjustierte Risikodifferenz −3,8%, 95%-KI −9,4 bis 1,8; p=0,190), PREVAIL (−0,8%, −8,4 bis 6,9; p=0,386), BrighterSide (+1,5%, −12,5 bis 15,6; p=0,584). 761 schwerwiegende unerwünschte Ereignisse registriert (nur eine möglicherweise studienbedingt). Adaptive Studiendesigns in dieser Population machbar.",
+    transfer:"Britische Krisendienste; deutsche Krisendienste ähnlich strukturiert; negatives Ergebnis wichtig für Versorgungsplanung."
   },
   {
-    journal:"Anasthesiol Intensivmed Notfallmed Schmerzther", year:"2026", pmid:"43085337",
-    author:"Wolf A et al.", pubdate:"25.11.2026",
-    added:"25.11.2026",
-    title:"Prävention und Screening von Delir bei älteren hospitalisierten Patienten: S3-Leitlinie mit Praxisempfehlungen",
-    sum:"Die neue deutsche S3-Leitlinie zu Delir im Alter bewertet Prävention, Diagnose und Behandlung stationär aufgenommener älterer Menschen, mit Schwerpunkt auf Methoden für Anästhesiologen.",
-    result:"Gepoolte Delir-Prävalenz in stationären medizinischen Patienten: 23 %. Strukturelles Risiko-Screening und regelmäßiges Delir-Screening (z.B. Nu-DESC) werden empfohlen; Benzodiazepine sollten vermieden werden, Routine-Prophylaxe mit Antipsychotika ist nicht indiziert.",
-    transfer:"Deutsche S3-Leitlinie, direkter Bezug zu deutschem Versorgungssystem"
+    journal:"Alzheimers Dement", year:"2026", pmid:"43188722",
+    author:"Duits FH et al.", pubdate:"Dez. 2026",
+    added:"15.12.2026", doi:"10.1002/alz.72051",
+    pubtype:["Journal Article"], errata:[],
+    title:"Junge Demenz in Niederlanden: Register mit 245 Personen, Zugang und Versorgungslücken dokumentiert",
+    sum:"Niederländische prospektive nationale Kohortenstudie zu Demenzerkrankung bei jüngeren Personen (&lt;65 Jahren). Studiendesign mit jährlichen Befragungen, medizinischen Unterlagen und optionalen Modulen (Biobank, Zusatzfragebögen).",
+    result:"245 Personen mit Demenz (Medianalter bei Erkrankungsbeginn 60 Jahre, IQR 55–64) und 156 Betreuer registriert. Alzheimer-Erkrankung 62%, Frontotemporale Demenz 23%. 66% der Betroffenen und 85% der Betreuer beantworteten Basis-Fragebögen. 62% in mindestens ein optionales Modul eingeschlossen. Register als einzigartige nationale Infrastruktur für breite Forschungsfragen positioniert; Versorgungslücken für junge Demenz erkennbar.",
+    transfer:"Niederländisches System, vergleichbar mit deutschem Versicherungswesen; Modell für nationales deutsches Register relevant."
   },
   {
-    journal:"Sex Reprod Healthc", year:"2026", pmid:"42994294",
-    author:"Klatter CK et al.", pubdate:"03.11.2026",
-    added:"06.11.2026",
-    title:"Perinatalpsychiatrie: multidisziplinäre versus monodisziplinäre Versorgung in den Niederlanden",
-    sum:"Ein Studienprotokoll vergleicht die Wirksamkeit von multidisziplinärer integrierter perinatalpsychiatrischer Versorgung mit monodisziplinärer Behandlung in niederländischen Kliniken mit Messungen psychischer Symptome und Neugeborenenoutcomes.",
-    result:"Das Protokoll definiert als Primäroutcome die Verringerung depressiver und Angstsymptome (EPDS-Score) nach 6 Wochen, plant n=167 Frauen mit Vergleich zur historischen PROMISES-Kohort (GP-Versorgung oder Psychotherapie).",
-    transfer:"Niederlande, vergleichbares Versicherungssystem mit Deutschland, integrierte Versorgung"
+    journal:"J Affect Disord", year:"2027", pmid:"43110359",
+    author:"Lovik A et al.", pubdate:"01.03.2027",
+    added:"30.11.2026", doi:"10.1016/j.jad.2026.122804",
+    pubtype:["Journal Article"], errata:[],
+    title:"Social-Media-Rekrutierung verdoppelt geschätzte Depressionsprävalenz durch Selbstselektionsbias",
+    sum:"Schwedische Bevölkerungsstudie mit 27.950 Teilnehmern, die Depressionsprävalenz in selbstrekrutierten (Social Media) versus eingeladenen (bevölkerungsrepräsentativ) Stichproben verglich.",
+    result:"Selbstrekrutierte Teilnehmer über Social Media zeigten ungefähr doppelte Prävalenz depressiver Symptome im Vergleich zu eingeladenen Teilnehmern. Unterschied statistisch signifikant. Erklärt hohe Depressionsprävalenzschätzungen teilweise durch Social-Media-verstärkten Selbstselektionsbias, nicht nur durch tatsächliche Zunahme.",
+    transfer:"Schwedische Bevölkerungsdaten; methodisches Problem für deutsche Online-Surveys und Prävalenzmeldungen relevant."
   },
   {
-    journal:"Addict Sci Clin Pract", year:"2026", pmid:"43181902",
-    author:"Rosenwohl-Mack S et al.", pubdate:"23.09.2026",
-    added:"13.12.2026",
-    title:"Brückenprogramme zur Methadon-Einleitung: 62 % Verbleibquote nach 30 Tagen bei OTP-Verbindung",
-    sum:"Eine retrospektive Fallserie untersuchte die Effektivität von Drei-Tage-Methadon-Bridging in einem Low-Threshold-Angebot als Zugang zu regulierten Opioid-Behandlungsprogrammen (OTP) in San Francisco.",
-    result:"Von 166 Patienten linkten 63 % (104/166) innerhalb von 7 Tagen zu einem OTP. Bei Verbleib nach 7 Tagen waren 62 % (64/104) nach 30 Tagen noch in Behandlung. OTP-Überweisung zu Bridge war mit 3,1-fach erhöhten Odds für 30-Tage-Verbleib assoziiert (p&lt;0,001). Keine methadon-bezogenen ED-Besuche oder Todesfälle.",
-    transfer:"USA, Low-Threshold-Modell, begrenzte Übertragbarkeit wegen anderer OTP-Regulierung"
+    journal:"Public Health Nutr", year:"2026", pmid:"43079994",
+    author:"Cuthbert O et al.", pubdate:"25.11.2026",
+    added:"25.11.2026", doi:"10.1017/S1368980026103942",
+    pubtype:["Journal Article"], errata:[],
+    title:"Ernährung und Demenzprävention bei britischen Südasiaten: Mangel an Bewusstsein, Stigma, kulturelle Sensibilität nötig",
+    sum:"Qualitative Fokusgruppenstudie mit 38 britischen Südasiaten (Mittelalter 55 Jahre, 68% Frauen) zu Barrieren und Förderfaktoren für Ernährungsumstellung zur Demenzrisikoreduktion.",
+    result:"Zentrale Barrieren: Mangel an Bewusstsein und Verständnis für Ernährungs-Demenz-Verbindung; Scham und Stigma bezüglich Demenz; praktische Hürden (Kosten, Bequemlichkeit, Verfügbarkeit); kulturelle Insensibilität von Ernährungsbotschaften; Sprache/Interpretation; gefühlte Unfähigkeit, langjährige Gewohnheiten zu brechen. Förderfaktoren: Gesundheitsfolgenverständnis, kulturell sensible Beratung, Kindheitserfahrungen, religiöse Praktiken, Peer-Einfluss. Fundament für kulturell angepasste Interventionen identifiziert.",
+    transfer:"Britische Community-Studie; deutsche Migrationsgesundheit ähnlich strukturiert; Vorlage für kulturadaptierte Prävention."
   },
   {
-    journal:"Psychiatr Hung", year:"2026", pmid:"43181074",
-    author:"Balázs J et al.", pubdate:"2026",
-    added:"13.12.2026",
-    title:"Übergangspflege in der Psychiatrie: Lücken zwischen Jugend- und Erwachsenenbehandlung in Ungarn",
-    sum:"Eine Roundtable-Diskussion zur Transitional Psychiatry in Ungarn identifizierte Herausforderungen und Chancen bei der Überbrückung der Behandlungslücke zwischen Jugendlichen- und Erwachsenenpsychiatrie.",
-    result:"Eine Arbeitsgruppe wurde gegründet, um die Implementierung von Transitional-Psychiatry-Standards in Ungarn zu unterstützen. Ohne spezifische quantitative Ergebnisse wurden fachliche Empfehlungen für ein System-Level-Vorgehen formuliert.",
-    transfer:"Ungarn, europäisches Gesundheitssystem, vergleichbar mit deutschsprachigem Raum"
+    journal:"Lancet Psychiatry", year:"2026", pmid:"43008764",
+    author:"Longden E et al.", pubdate:"10.11.2026",
+    added:"10.11.2026", doi:"10.1016/S2215-0366(26)00330-5",
+    pubtype:["Journal Article", "Randomized Controlled Trial", "Multicenter Study"], errata:["Lancet Psychiatry. 2027 Jan;14(1):e2. doi: 10.1016/S2215-0366(26)00371-8."],
+    title:"Dialogische Therapie bei Hörstimmen: 63% Verbesserung der persönlichen Genesung",
+    sum:"Randomisierte Studie in britischen Krisendiensten bei 309 Personen mit Psychose und suizidaler Krise, verglich dialogische Therapie mit Halluzinationen (bis 26 Sitzungen) gegen Standardbehandlung über 8 Monate.",
+    result:"Persönliche Genesung nach 8 Monaten signifikant besser in der Therapiegruppe (adjustierte Differenz 6,97, 95%-KI 5,00–8,95; p&lt;0,0001; Effektstärke 0,63). 12 von 15 Sekundäroutcomes zugunsten Therapie, darunter alle stimmenspezifischen Maße (Effektstärken 0,18–0,86). Effekt 14 Monate später vermindert (adjustierte Differenz 3,55; p=0,0073; Effektstärke 0,32). Keine schwerwiegenden unerwarteten Nebenwirkungen.",
+    transfer:"Britisches NHS-System, vergleichbare Krisendienste; direkte Anwendbarkeit auf deutsche Strukturen begrenzt, aber Versorgungsergebnis aussagekräftig."
   },
   {
-    journal:"Psychiatr Hung", year:"2026", pmid:"43181075",
-    author:"Korim A et al.", pubdate:"2026",
-    added:"13.12.2026",
-    title:"Tagesklinik statt Stationärisierung: Hospitalisierungsquote in Ungarn deutlich gesunken",
-    sum:"Eine Übersicht beschreibt die Veszprém Day Therapy Unit als Modell zur Prävention stationärer Aufenthalte durch strukturierte ambulante Gruppen-Rehabilitation für chronische psychiatrische Erkrankungen (Schizophrenie, bipolare Störung, schwere Depression).",
-    result:"In der Veszprém-Region sank die Hospitalisierungsrate bei Patienten des psychiatrischen Ambulanzdienstes in den letzten Jahren deutlich. Die meisten Patienten zeigten klinische Besserung mit Dauer mehrerer Monate nach dem 10–12-wöchigen Programm. Besondere Verbesserungen bei Patienten im Alter 18–30 Jahren.",
-    transfer:"Ungarn, europäisches System, Community-based Care-Modell vergleichbar mit deutschen Tageskliniken"
+    journal:"BMC Oral Health", year:"2026", pmid:"43120450",
+    author:"Phenwan T et al.", pubdate:"11.09.2026",
+    added:"01.12.2026", doi:"10.1186/s12903-026-09558-y",
+    pubtype:["Journal Article", "Systematic Review"], errata:[],
+    title:"Zahnversorgung bei Demenz: Fragmentiert, ungleich, Person-zentriert unterentwickelt",
+    sum:"Systematische Analyse von 170 britischen Politikdokumenten zu Mundgesundheit bei Demenz; qualitative Auswertung der Inhalte zur Zugänglichkeit und Gestaltung.",
+    result:"19 Dokumente (11%) behandelten Demenz spezifisch. Die meisten (63%) richteten sich an Fachpersonal, nur 2 an Menschen mit Demenz selbst. Leitlinien waren fragmentiert, ohne messbare Outcomes; Sprache variierte in Sensibilität gegenüber Betroffenen. Dementia-Advocacy-Organisationen produzierten zugänglichere Ressourcen, diese aber nicht systematisch in formale Richtlinien integriert. Fazit: Koordinierte, dementia-sensitive Policy mit messbaren Ergebnissen notwendig.",
+    transfer:"Britannische Gesundheitspolitik; deutsche Länder-Policy ähnlich fragmentiert; Transfer für Agenda zur Versorgungskoordination."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2501,7 +2507,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "18.12.2026";
+const NEWS_STAND = "19.12.2026";
 const NEWS = [
   {titel:"GDG-Podcast zur Kinder- und Jugendpsychiatrie „ECHT BESONDERS!?“", datum:"2026-12-17", url:"https://www.monitor-versorgungsforschung.de/news/gdg-podcast-zur-kinder-und-jugendpsychiatrie-echt-besonders/"},
   {titel:"FinanzKommission Gesundheit: bvvp warnt vor Hürden in der Psychotherapie", datum:"2026-12-16", url:"https://www.monitor-versorgungsforschung.de/news/finanzkommission-gesundheit-bvvp-warnt-vor-huerden-in-der-psychotherapie/"},
@@ -2511,14 +2517,14 @@ const NEWS = [
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
-  {titel:"Was kann mir gerade am besten helfen: Psychotherapie, psychologische Beratung oder Coaching / Welche der drei Formen wann im Leben nachhaltig unterstützt", datum:"2026-12-17", url:"https://www.presseportal.de/pm/66044/6412421", quelle:"presseportal.de"},
+  {titel:"Projekt „VERA-PPD“: Postpartale Depressionen früher erkennen und besser versorgen", datum:"2026-12-18", url:"http://idw-online.de/de/news883021", quelle:"idw"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 
 // Meldungen des G-BA — taeglich von scripts/newsfeed.py
 // === SELBST-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const SELBST = [
-  {titel:"Richtlinie zur datengestützten einrichtungsübergreifenden Qualitätssicherung: Veröffentlichung einer aktualisierten Patienteninformation zum Verfahren 16 – ambulante psychotherapeutische Versorgung gesetzlich Krankenversicherter", datum:"2026-12-17", url:"/beschluesse/8212/", quelle:"G-BA"},
+  {titel:"Personalausstattung Psychiatrie und Psychosomatik-Richtlinie: Verlängerung der Fristen für die Nachweise mittels Spezifikation", datum:"2026-12-18", url:"/beschluesse/8228/", quelle:"G-BA"},
   {titel:"Ambulante Psychotherapie: Konsiliarberichte werden aussagekräftiger, digitale Übermittlung künftig möglich", datum:"2026-10-15", url:"/presse/pressemitteilungen-meldungen/1358/", quelle:"G-BA"},
 ];
 // === SELBST-BLOCK-ENDE ===
