@@ -1,11 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://mental.m-vf.de/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://mental.m-vf.de/studie/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://mental.m-vf.de/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://mental.m-vf.de/studie/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://mental.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://mental.m-vf.de/newsletter.html</loc></url>
+<url><loc>https://mental.m-vf.de/studienfinder.html</loc></url>
 <url><loc>https://mental.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://mental.m-vf.de/studie/43208880/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://mental.m-vf.de/studie/43205956/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://mental.m-vf.de/studie/43205950/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://mental.m-vf.de/studie/43197700/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://mental.m-vf.de/studie/43197254/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://mental.m-vf.de/studie/43144735/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://mental.m-vf.de/studie/43188722/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://mental.m-vf.de/studie/43126172/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://mental.m-vf.de/studie/43120450/</loc><lastmod>2026-12-19</lastmod></url>
