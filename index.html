@@ -2421,68 +2421,18 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "20. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "21. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Eur J Psychotraumatol", year:"2026", pmid:"43208880",
-    author:"Letica-Crepulja M et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.1080/20008066.2026.2766040",
+    journal:"JAMA Netw Open", year:"2026", pmid:"43210538",
+    author:"Tsai G et al.", pubdate:"01.12.2026",
+    added:"18.12.2026", doi:"10.1001/jamanetworkopen.2026.49843",
     pubtype:["Journal Article"], errata:[],
-    title:"Modulare Trauma-Therapie für therapieresistente Veteranen: 43% Nonresponder, aber 4,3% Dropout",
-    sum:"Kroatische Studie mit 90 kriegstraumatisierten Veteranen (Durchschnittsalter 56,5 Jahre) testete modulare, störungsspezifische Gruppen-ESTAIR-Intervention für komplexe PTBS ohne Trauma-Verarbeitung gegen Treatment-as-usual.",
-    result:"Signifikante Reduktion der Komplexe-PTBS-Symptome in der Interventionsgruppe gegenüber Kontrolle (p=0,003), mit Verbesserungen bei DSO-Symptomen (p=0,006) und PTBS-Symptomen (p=0,042). Dropout war mit 4,3% sehr niedrig, Follow-up-Completion 91,5% – hohe Akzeptanz auch bei chronisch Erkrankten mit durchschnittlich 16+ Jahren Behandlungsgeschichte. Sekundäre Outcomes (Depression, Angst, Alkohol) zeigten keine signifikanten Effekte.",
-    transfer:"Südosteuropa mit ähnlichen Versorgungssystemen, Befund zu Modularisierung auch für deutsche Trauma-Ambulanzen relevant."
-  },
-  {
-    journal:"BMJ Open", year:"2026", pmid:"43205950",
-    author:"Simpson J et al.", pubdate:"17.12.2026",
-    added:"17.12.2026", doi:"10.1136/bmjopen-2026-119688",
-    pubtype:["Journal Article"], errata:[],
-    title:"Advance Statements reduzieren Zwangseinweisungen – Implementierungsstudie im NHS",
-    sum:"Britische Studie untersucht Implementierung von Advance Statements (schriftliche Willenserklärungen zur psychiatrischen Behandlung) zur Reduktion von Zwangsaufnahmen im NHS.",
-    result:"Advance Statements sind bislang die einzige evidenzbasierte Intervention, die Zwangseinweisungen nachweislich senken, mit besonderem Nutzen für marginalisierte Gruppen. Studie wird Effektivität in einem NHS Trust evaluieren und Ressourcen für CAMHS und Dienste für ältere Erwachsene entwickeln, mit Regressionsanalysen zu Detentionen unter dem Mental Health Act über 18 Monate.",
-    transfer:"Direkter England-Bezug, deutsches Äquivalent sind Betreuungsverfügungen; Vergleichbarkeit durch ähnliche Schutzmechanismen."
-  },
-  {
-    journal:"BMJ Open", year:"2026", pmid:"43205956",
-    author:"Delichère M et al.", pubdate:"17.12.2026",
-    added:"17.12.2026", doi:"10.1136/bmjopen-2026-121989",
-    pubtype:["Journal Article", "Observational Study"], errata:[],
-    title:"Mental Health First Aid in Frankreich: Effektivität für Stigma-Reduktion und Prävention",
-    sum:"Französische retrospektive und prospektive Beobachtungsstudie mit bis zu 20.000 bisherigen und 700 neuen MHFA-Trainingsteilnehmenden prüft, ob Training stigmatisierende Haltungen reduziert und Hilfefähigkeiten stärkt.",
-    result:"Studienprotokoll (Datenerhebung läuft bis Juli 2027). Ziel ist Evaluierung von MHFA-Effektivität auf Stigma-Reduktion und Hilfsfähigkeiten in Frankreich, Charakterisierung von Profilen trainierter Ersthelfer, Bewertung von Auswirkungen auf psychisches Wohlbefinden und Exploration psychosozialer Prozesse (Empathie, Mitgefühl, Emotionsregulation).",
-    transfer:"Frankreich, vergleichbare europäische Präventionsstrategie, aber Ergebnisse erst 2027 verfügbar."
-  },
-  {
-    journal:"Int Arch Occup Environ Health", year:"2026", pmid:"43197254",
-    author:"Valero E et al.", pubdate:"16.12.2026",
-    added:"16.12.2026", doi:"10.1007/s00420-026-02250-2",
-    pubtype:["Journal Article"], errata:[],
-    title:"Prekäre Beschäftigung plus ungleiche Hausarbeit verdoppeln Depressionsrisiko bei Frauen",
-    sum:"Spanische Erhebung untersuchte bei 2.180 Frauen, wie Erwerbstätigkeit und Hausarbeitslast zusammen die psychische Gesundheit beeinflussen.",
-    result:"Frauen in prekärer Beschäftigung hatten ein 2,41fach erhöhtes Risiko für schlechte psychische Gesundheit (95%-KI 1,50–3,89), bei zusätzlich ungleicher Hausarbeitsteilung stieg das Risiko auf 2,70 (95%-KI 1,95–3,73) – höher als bei Arbeitslosigkeit oder Hausfrauen. Die kombinierte Last prekärer Arbeit und Hausarbeitslast belastet psychische Gesundheit stärker als Nichterwerbstätigkeit.",
-    transfer:"Spanische Datenbasis, aber soziale Determinanten psychischer Gesundheit sind europaweit vergleichbar."
-  },
-  {
-    journal:"Int J Circumpolar Health", year:"2026", pmid:"43197700",
-    author:"Kaiser S et al.", pubdate:"31.12.2026",
-    added:"16.12.2026", doi:"10.1080/22423982.2026.2778197",
-    pubtype:["Journal Article"], errata:[],
-    title:"Emotionale Probleme bei Mädchen in Nordnorwegen gestiegen, Verhaltensprobleme bei beiden Geschlechtern stabil",
-    sum:"Norwegische Längsschnittstudie mit 4.796 Jugendlichen an drei Zeitpunkten (2001, 2017, 2024) verfolgte Entwicklung emotionaler Probleme, Verhaltensauffälligkeiten, Hyperaktivität, Beziehungsprobleme und prosoziales Verhalten.",
-    result:"Signifikante Geschlechts-Zeit-Interaktion für emotionale Probleme: Mädchen zeigten statistisch signifikante Zunahme über die Zeit, Jungen blieben relativ stabil. Hyperaktivität nahm um einen Punkt von T2 zu T3 für beide Geschlechter in allen Klassen zu. Prosoziales Verhalten war bei Mädchen höher als Jungen und blieb relativ stabil, besonders bei Mädchen. Die Befunde deuten auf geschlechtsspezifische Trends bei emotionalen Problemen und steigende Hyperaktivität hin.",
-    transfer:"Nordisches Land, vergleichbar mit deutschem Schulsystem und Versorgungsauftrag für Jugendliche."
-  },
-  {
-    journal:"J Affect Disord", year:"2027", pmid:"43144735",
-    author:"Buschmann J et al.", pubdate:"01.03.2027",
-    added:"06.12.2026", doi:"10.1016/j.jad.2026.122833",
-    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
-    title:"Nach Psychotherapie für Depression im Alter: 50% erreichen Remission, aber 43% Nonresponder",
-    sum:"Deutsche Multicenter-Studie mit 121 Älteren (ab 60) mit mittelschwerer bis schwerer Depression verglich supportive Psychotherapie mit spezifischer kognitiv-behavioraler Therapie für Late-Life Depression über durchschnittlich 2,7 Jahre Follow-up.",
-    result:"GDS-Scores blieben über 2,7 Jahre stabil (p=0,41). Kumulativ erfüllten 50,4% Remissions- und 57,0% Responsskriterien in mindestens einer Nachuntersuchung. Trajektorien zeigten: 16,5% stabiler Responder/14,9% stabiler Remitter, 28,9%/24,0% Rückfälle nach Initial-Response, 43,0%/49,6% Nonresponder, 11,6% späte Responder. Baseline-Charakteristika unterschieden die Gruppen nicht signifikant.",
-    transfer:"Deutsche Multicenter-RCT mit deutschem Versorgungskontext, direkt anwendbar."
+    title:"Niedrigschwelliger Zugang zu Suchtbehandlung: 79,5% der Patienten erreicht",
+    sum:"Evaluiert ein Systemtransformationsprogramm in Los Angeles zur Steigerung der Behandlungsbeteiligung von Menschen mit Substanzgebrauchsstörungen durch Abbau von Barrieren.",
+    result:"77,0% der Suchtbehandlungsagenturen (57 von 74) implementierten niedrigschwellige Ansätze; 79,5% der betreuten Patienten (33.892 von 42.622) wurden über diese Strategien erreicht; die Zahl der versorgten Patienten stieg um 4,7% im Fiskaljahr 2024–2025.",
+    transfer:"USA, aber Implementierungsrahmen übertragbar auf deutsche Suchtversorgung mit dezentralen Strukturen."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2507,7 +2457,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "20.12.2026";
+const NEWS_STAND = "21.12.2026";
 const NEWS = [
   {titel:"GDG-Podcast zur Kinder- und Jugendpsychiatrie „ECHT BESONDERS!?“", datum:"2026-12-17", url:"https://www.monitor-versorgungsforschung.de/news/gdg-podcast-zur-kinder-und-jugendpsychiatrie-echt-besonders/"},
   {titel:"FinanzKommission Gesundheit: bvvp warnt vor Hürden in der Psychotherapie", datum:"2026-12-16", url:"https://www.monitor-versorgungsforschung.de/news/finanzkommission-gesundheit-bvvp-warnt-vor-huerden-in-der-psychotherapie/"},
