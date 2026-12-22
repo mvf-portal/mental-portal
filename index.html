@@ -2421,48 +2421,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "21. Dez. 2026, 05:24 Uhr";
+const SNAP_DATE = "22. Dez. 2026, 05:25 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"JAMA Netw Open", year:"2026", pmid:"43210538",
-    author:"Tsai G et al.", pubdate:"01.12.2026",
-    added:"18.12.2026", doi:"10.1001/jamanetworkopen.2026.49843",
+    journal:"Eur J Gen Pract", year:"2026", pmid:"43222377",
+    author:"Rouzé H et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.1080/13814788.2026.2776683",
     pubtype:["Journal Article"], errata:[],
-    title:"Niedrigschwelliger Zugang zu Suchtbehandlung: 79,5% der Patienten erreicht",
-    sum:"Evaluiert ein Systemtransformationsprogramm in Los Angeles zur Steigerung der Behandlungsbeteiligung von Menschen mit Substanzgebrauchsstörungen durch Abbau von Barrieren.",
-    result:"77,0% der Suchtbehandlungsagenturen (57 von 74) implementierten niedrigschwellige Ansätze; 79,5% der betreuten Patienten (33.892 von 42.622) wurden über diese Strategien erreicht; die Zahl der versorgten Patienten stieg um 4,7% im Fiskaljahr 2024–2025.",
-    transfer:"USA, aber Implementierungsrahmen übertragbar auf deutsche Suchtversorgung mit dezentralen Strukturen."
+    title:"Patientensuizid belastet Hausärzte stark – 45,8 % berichten Exposition, 58,2 % erhalten keine Unterstützung",
+    sum:"Französische Querschnittstudie mit 1.422 Ärzten zur emotionalen, traumatischen und beruflichen Belastung durch Patientensuizide in der Hausarztpraxis.",
+    result:"45,8 % der Teilnehmer berichteten Suizidexposition. 9,4 % erreichten ein IES-R-Score &gt; 33 (wahrscheinliche Posttraumatische Belastungsstörung). 28,3 % berichteten negative berufliche Auswirkungen, 17,9 % erwogen Karrierewechsel. 58,2 % erhielten keine Unterstützung nach Suizidexposition. Weibliches Geschlecht und Schuldgefühl waren signifikant mit höherer traumatischer und emotionaler Belastung assoziiert (p &lt; 0,001).",
+    transfer:"Frankreich, vergleichbares primärärztliches System; Suizidprävention im ambulanten Sektor relevant"
   },
   {
-    journal:"Psychooncology", year:"2026", pmid:"43144457",
-    author:"Buja A et al.", pubdate:"Dez. 2026",
-    added:"06.12.2026", doi:"10.1002/pon.70667",
+    journal:"Epidemiol Psychiatr Sci", year:"2026", pmid:"43208881",
+    author:"Bower M et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.1017/S2045796026101255",
     pubtype:["Journal Article"], errata:[],
-    title:"Psychiatrische Komorbiditäten verschlechtern Prognose und verdoppeln Kosten bei Melanom",
-    sum:"Populationsbasierte Studie zu Effekten psychiatrischer Erkrankungen auf Mortalität und Kosten bei 2.743 Melanom-Patienten in der italienischen Region Venetien.",
-    result:"Psychiatrische Störungen bei 7,0% der Melanom-Patienten assoziiert mit 2,76-fach erhöhter Mortalität (95%-KI 1,92–3,97), besonders in frühen Stadien (Stadium I/II: HR 3,09 bzw. 2,93). Drei-Jahres-Gesamtkosten um 50% erhöht (€23.533 vs. €15.647). Autoren empfehlen systematisches psychisches Screening und integrierte psychoonkologische Versorgung.",
-    transfer:"Italien, Versorgungsforschung mit privatversichertem System, auf deutsche Kliniken mit integrierten Diensten übertragbar."
+    title:"Einsamkeit und schwache soziale Unterstützung verdoppeln Risiko für Angststörung, Depression und Suchterkrankung",
+    sum:"Australische bevölkerungsrepräsentative Querschnittsstudie mit 15.893 Befragten (16–85 Jahre) zu Struktur- und Funktionsdimensionen sozialer Verbundenheit und psychischen Störungen.",
+    result:"Ca. 15 % berichteten Einsamkeit im vergangenen Monat, 7 % sehr niedrige soziale Aktivität, 6 % niedrige wahrgenommene Unterstützung (&gt; 1 Mio. Australier). Einsamkeit und niedrige wahrgenommene Unterstützung prädiziert höhere Odds für Angststörung, Depression und Suchterkrankung in adjustierten Modellen. Verheiratetsein assoziiert mit reduzierten Odds für Depression und Suchterkrankung. Funktionale Maße waren stärkere und konsistentere Prädiktoren als strukturelle.",
+    transfer:"Australien, vergleichbare bevölkerungsgesundheitliche Prioritäten; Soziale Qualität über Quantität der Kontakte"
   },
   {
-    journal:"Pol Merkur Lekarski", year:"2026", pmid:"43075878",
-    author:"Rudnyeva OM et al.", pubdate:"2026",
-    added:"24.11.2026", doi:"10.36740/Merkur202605101",
+    journal:"BMC Psychiatry", year:"2026", pmid:"43212469",
+    author:"Baltzis S et al.", pubdate:"15.12.2026",
+    added:"18.12.2026", doi:"10.1186/s12888-026-08977-z",
     pubtype:["Journal Article"], errata:[],
-    title:"Ukrainische Kinder: Psychische Belastung im Krieg überfordert Versorgungssystem",
-    sum:"Untersuchung der psychischen Erkrankungen bei ukrainischen Kindern während des Krieges und der Fähigkeit des Gesundheitssystems, seinen Versorgungsverpflichtungen nachzukommen.",
-    result:"Fünfjahres-Übergangsfrist für geplante Reformmaßnahmen zu lang, um die steil angestiegenen psychischen Störungen bei Kindern (von 4,5 Mio. in der Ukraine) zu bewältigen. Staat kann derzeit Verpflichtungen nicht erfüllen; für 1,5 Mio. Flüchtlingskinder außerhalb der Ukraine fehlt kontinuierliche Betreuung. Experten fordern sofortige Maßnahmen statt verzögerter Reform.",
-    transfer:"Ukraine, Versorgungskrise mit Lektionen für Katastrophenpsychiatrie und Priorisierung knapper Ressourcen."
+    title:"Depressive Symptome, nicht Therapieresistenz allein, bestimmen Suizidrisiko – Bewältigung ist Schutzfaktor",
+    sum:"Schwedische Querschnittstudie mit 231 Depressiven zur Vorhersage von Suizidalität durch Therapieresistenz, depressive Schwere und Bewältigungsstrategien.",
+    result:"In multivariater Analyse war depressive Symptomstärke (β = 0,58; p &lt; 0,001) stärkster Prädiktor für Suizidalität. Therapieresistenz (DM-TRD-Score) war nach Adjustierung nicht unabhängig assoziiert. Vermeidungs-Coping assoziiert mit höherer Suizidalität (β = 0,22; p &lt; 0,001), Akzeptanz/Reappraisal mit niedrigerer (β = −0,14; p = 0,039). Modell erklärte 47,5 % der Varianz.",
+    transfer:"Schweden, vergleichbare spezialisierte psychiatrische Versorgung; Bewältigungsstrategien als ergänzendes Suizidrisiko-Assessment"
   },
   {
-    journal:"J Psychiatry Neurosci", year:"2026", pmid:"43018144",
-    author:"Mombelli S et al.", pubdate:"01.01.2026",
-    added:"12.11.2026", doi:"10.1139/jpn-2026-0082",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Kombinierte Theorie- und Datenmodelle verbessern Risikovorhersage bei Psychose",
-    sum:"Proposales Framework für Integration theoriegestützter Rechenmodelle und datengestützter Verfahren zur Verbesserung der Kliniktauglichkeit und Mechanismuserkenntnis bei der Psychose-Onset-Prognose.",
-    result:"Framework zeigt, dass Kombination aus mechanistischen Modellen und Machine-Learning-Vorhersagen die Generalisierbarkeit über klinische Kohorten verbessert, individualisierte Risikobewertung ermöglicht und mechanistisch informierte Subgruppen identifiziert. Nachteil: Fragen zu Zuverlässigkeit, Skalierbarkeit und ethischer Implementierung bleiben offen.",
-    transfer:"Kanada/international, Methodik zur Brückung von Forschung und Klinik bei psychotischen Störungen prinzipiell übertragbar."
+    journal:"Child Abuse Negl", year:"2026", pmid:"43171937",
+    author:"Varnish C et al.", pubdate:"11.12.2026",
+    added:"11.12.2026", doi:"10.1016/j.chiabu.2026.108461",
+    pubtype:["Journal Article"], errata:[],
+    title:"Platzierungswechsel schaden psychisch – wie Übergänge gestaltet werden, bestimmt das Ausmaß des Schadens",
+    sum:"Britische qualitative Studie mit 19 Pflegekindern (16–24 Jahre) und 17 Sozialarbeitern zu psychischen Folgen von Platzierungsinstabilität im Kinderschutzsystem.",
+    result:"Drei Themen identifiziert: (1) psychische Kosten durch Beziehungsverlust und Instabilität; (2) systemische Versäumnisse; (3) bewusste Praxis zur Sicherung von Stabilität. Teilnehmer betonten, dass psychische Belastung durch konkrete relationale Praktiken reduziert werden kann: transparente Kommunikation, stufenweise Übergänge, sinnvolle Partizipation, therapeutische Kontinuität – unabhängig davon, ob Wechsel stattfinden.",
+    transfer:"Großbritannien, vergleichbare Kinderwohlfahrtsstruktur; Übergänge zwischen Systemen als Gestaltungsaufgabe"
+  },
+  {
+    journal:"Schizophr Res", year:"2026", pmid:"43110773",
+    author:"Reid C et al.", pubdate:"28.11.2026",
+    added:"30.11.2026", doi:"10.1016/j.schres.2026.11.011",
+    pubtype:["Journal Article", "Systematic Review", "Meta-Analysis", "Review"], errata:[],
+    title:"Gruppentherapie für junge Menschen mit Psychose: reduziert Symptome und Hospitalisierung",
+    sum:"Systematischer Review und Metaanalyse von 18 RCT-Studien zu Gruppentherapie versus Kontrollbedingungen bei 12- bis 35-Jährigen mit Psychose (754 Teilnehmer).",
+    result:"Gruppentherapie reduzierte Psychosesymptome signifikant (SMD = 0,62; 95 %-KI 0,10–1,12; p = 0,019), Negativsymptome (SMD = 0,32; p = 0,001) und verbesserte Funktionsfähigkeit (SMD = 0,56; p = 0,049). Hospitalisierungsrate sank (RR = 0,29; 95 %-KI 0,09–0,89; p = 0,030). Positive Symptome, Depression und Lebensqualität zeigten keine signifikanten Effekte. Limitationen: 61,1 % hohe Bias-Risikowerte.",
+    transfer:"Großbritannien, Spanien, vergleichbare spezialisierte Versorgungsstrukturen; Effizienzmodell für knappe Ressourcen"
+  },
+  {
+    journal:"Harm Reduct J", year:"2026", pmid:"43206985",
+    author:"Presley B et al.", pubdate:"24.09.2026",
+    added:"17.12.2026", doi:"10.1186/s12954-026-01542-7",
+    pubtype:["Journal Article"], errata:[],
+    title:"Flexible, beziehungsorientierte Opioidbehandlung verbessert Zugang und Bindung – kanadische Analyse",
+    sum:"Kanadische qualitative Sekundäranalyse von 70 Interviews (23 Patienten, 47 Fachleute) an 11 Opioid-Agonisten-Therapie-Programmen in 5 Provinzen zu Person-centered Care und Chancengleichheit.",
+    result:"Drei übergreifende Faktoren für erfolgreiche, zugängliche Versorgung identifiziert: (1) therapeutische Allianz als Vertrauensgrundlage, (2) teambasierte, an komplexe Bedürfnisse angepasste Wraparound-Leistungen, (3) Integration von Wohnen und Suchtbehandlung in fragmentierten Systemen. Flexibilität als Equity-Praxis: Anpassung der Versorgung an Patientengegebenheiten ermöglichte durchgehende Engagement.",
+    transfer:"Kanada, vergleichbare dezentralisierte Suchtversorgung; Modell der Zugangserleichterung durch Flexibilität"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2473,7 +2493,7 @@ const RADAR_STAND = "21.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#mental";
 const RADAR_EIGENES = 11;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-11", "2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05", "2027-02-26", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2487,7 +2507,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "21.12.2026";
+const NEWS_STAND = "22.12.2026";
 const NEWS = [
   {titel:"GDG-Podcast zur Kinder- und Jugendpsychiatrie „ECHT BESONDERS!?“", datum:"2026-12-17", url:"https://www.monitor-versorgungsforschung.de/news/gdg-podcast-zur-kinder-und-jugendpsychiatrie-echt-besonders/"},
   {titel:"FinanzKommission Gesundheit: bvvp warnt vor Hürden in der Psychotherapie", datum:"2026-12-16", url:"https://www.monitor-versorgungsforschung.de/news/finanzkommission-gesundheit-bvvp-warnt-vor-huerden-in-der-psychotherapie/"},
