@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43237520",
+  "journal": "Bipolar Disord",
+  "year": "2027",
+  "author": "Douglas KM et al.",
+  "pubdate": "Feb. 2027",
+  "added": "24.12.2026",
+  "doi": "10.1111/bdi.70246",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Neuseeland, Prinzipien der Stepped-Care-Integration und psychosozialer Nachsorge auf deutsche Strukturen übertragbar.",
+  "title": "Kognitive Remediation verbessert Exekutivfunktionen bei affektiven Störungen",
+  "sum": "Randomisierte kontrollierte Studie mit 101 Patienten (Bipolare Störung n=64, Major Depression n=37) nach Entlassung aus stationärer Versorgung; Vergleich von IPSRT (Interpersonal Social Rhythm Therapy) plus 8-wöchige Gruppen-Kognitive Remediation versus IPSRT allein über 12 Monate.",
+  "result": "Globale Kognition unterschied sich zwischen Gruppen nicht signifikant (d=0,33 bei Behandlungsende). Exekutivfunktion verbesserte sich bei Behandlungsende (d=0,38) und Follow-up 18 Monate (d=0,39) signifikant mehr in IPSRT+CR-Gruppe. Arbeitsgedächtnis signifikant bei Follow-up (d=0,39). Bei Studienabsolventen zeigten IPSRT+CR-Gruppe bessere subjektive Kognition (d=0,62) und Lebensqualität (d=0,58) bei Follow-up.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235114",
+  "journal": "BMC Psychiatry",
+  "year": "2026",
+  "author": "Chew YX et al.",
+  "pubdate": "03.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12888-026-08709-3",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Malaysia, vergleichbare psychiatrische Versorgungsstruktur; Prinzipien auf deutschsprachige Adaptationen übertragbar.",
+  "title": "Malay ASQ zeigt hohe Sensitivität zur Früherkennung von Suizidrisiko",
+  "sum": "Validierungsstudie des Ask Suicide-Screening Questions in Malaysia an 133 psychiatrischen Patienten mit klinischem Interview als Referenzstandard.",
+  "result": "Sensitivität 98,3 %, Spezifität 65,3 %, Gesamtgenauigkeit 79,7 %, AUC 0,818 (95 % KI 0,745–0,891). Das Instrument erwies sich als praktikabel für die Früherkennung von Suizidrisiko in psychiatrischen Versorgungssettings.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235088",
+  "journal": "BMC Psychiatry",
+  "year": "2026",
+  "author": "Ren Y et al.",
+  "pubdate": "12.09.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12888-026-08613-w",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "China, vergleichbares stationäres Versorgungssetting; Nomogramm-Methode auf deutsche Kliniken adaptierbar.",
+  "title": "Nomogramm zur Vorhersage von Suizidversuchen bei hospitalisierten Jugendlichen",
+  "sum": "Entwicklung eines Nomogramms an 542 hospitalisierten Jugendlichen und jungen Erwachsenen (Training: n=379, Validierung: n=163) zur Risikovorhersage anhand von nicht-suizidaler Selbstverletzung, Prolaktin, Cortisolspiegeln, Zahl der Hospitalisierungen und Bildungsniveau.",
+  "result": "AUC Training 0,771 (95 % KI 0,715–0,827), Validierung 0,788 (95 % KI 0,711–0,865). Das Modell zeigt moderate Diskriminationsfähigkeit und identifiziert Risikoprofile für gezielte Suizidprävention bei hospitalisierten Patienten.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43230596",
+  "journal": "Bipolar Disord",
+  "year": "2027",
+  "author": "Inder ML et al.",
+  "pubdate": "Feb. 2027",
+  "added": "23.12.2026",
+  "doi": "10.1111/bdi.70245",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Neuseeland, vergleichbares englischsprachiges Versorgungssystem; Chronotherapie-Ansatz für deutsche Spezialsprechstunden Bipolare Störung relevant.",
+  "title": "Kombinierte Licht- und Sozialrhythmus-Therapie bei therapieresistenter bipolarer Störung zeigt Machbarkeit",
+  "sum": "Feasibility-Studie mit zehn Patienten mit therapieresistenter bipolarer Störung über zwölf Wochen tägliche Lichtbox und wöchentliche Sozialrhythmus-Therapie; Outcome gemessen mit Life Interval Follow-up Evaluation bei Baseline, 6 und 12 Monaten.",
+  "result": "Neun Patienten beendeten die Intervention (Machbarkeit belegt). Signifikante Unterschiede in depressiven Symptomen von Baseline zu 12 Monaten und in Gesamtaffektbelastung von Baseline zu 6 und 12 Monaten. Die Intervention zeigte Akzeptabilität und Hinweise auf Auswirkungen auf depressive Symptomatik.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43230459",
+  "journal": "J Community Psychol",
+  "year": "2027",
+  "author": "Moore CR et al.",
+  "pubdate": "Jan. 2027",
+  "added": "23.12.2026",
+  "doi": "10.1002/jcop.70181",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA – nur Erkenntnisse zu strukturellen Barrieren und Ressourcenmangel sind übertragbar, nicht das Schulsystem selbst.",
+  "title": "Schulpersonal identifiziert Trauma, Ressourcenmangel und Systembarrieren als Schülerbelastung",
+  "sum": "Qualitative Studie mit fünf Fokusgruppen von 25 Schulangestellten an einer Schule in armer Gemeinde im urbanen Mittleren Westen der USA; Themenanalyse zu wahrgenommenen Schülerherausforderungen und relevanten Faktoren.",
+  "result": "Fünf Hauptthemen: Schulpersonal erkannte erhebliche psychische Belastungen bei Schülern; vorhandene Unterstützungsangebote waren bekannt; Faktoren auf Schülerebene (Gesundheitskompetenz, Technologienutzung), Schulebene (unzureichende Ressourcen, unbefriedigte Personalbedarfe) und außerschulische Faktoren (Stigma, finanzielle Belastung der Familie) beeinflussen psychische Gesundheit. Finanzielle Restriktionen begrenzen Engagement.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43229601",
+  "journal": "Actas Esp Psiquiatr",
+  "year": "2026",
+  "author": "Wang M et al.",
+  "pubdate": "15.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.62641/aep.2402",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, Versorgungskontext für Kinder mit Verhaltensproblemen im Kontext medizinischer Behandlung; Strukturen auf deutschsprachige Zahnarztpraxen und Ambulanzen anwendbar.",
+  "title": "KVT + Achtsamkeit verbessert Exekutivfunktion und Kooperation bei ADHS-Kindern in Zahnbehandlung",
+  "sum": "Retrospektive Kohortenstudie mit 115 ADHS-Kindern (KVT+MBI+strukturierte Pflege n=58 vs. Routineführung n=57) über 12 Wochen; Outcomes bei Baseline, Woche 4, 8, 12.",
+  "result": "KVT+MBI-Gruppe zeigte bei Woche 12 niedrigere BRIEF-2-Scores (61,1±4,8 vs. 70,5±5,2; MD=-9,4, 95%-KI -11,3 bis -7,6) und niedrigere Conners-3-Scores (57,8±4,1 vs. 69,0±4,4; MD=-11,2, 95%-KI -12,8 bis -9,6; beide p<0,001). Sekundäre Outcomes zeigten bessere Emotionsregulation, höhere Kooperationswerte und niedrigere Zahnangst, ADHS-Symptome und Elternbelastung (alle p≤0,002).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
   "pmid": "43237463",
   "journal": "Bipolar Disord",
   "year": "2027",
