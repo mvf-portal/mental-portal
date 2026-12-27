@@ -1,7 +1,7 @@
 # Psychische Gesundheit · Rechercheportal
 
-Ein Rechercheportal zum Themenfeld **Psychische Gesundheit**: 71 Datenbanken in 9 Rubriken,
-davon 34 mit Live-Suche, dazu eine täglich aus PubMed kuratierte Studienauswahl mit
+Ein Rechercheportal zum Themenfeld **Psychische Gesundheit**: 92 Datenbanken in 10 Rubriken,
+davon 40 mit Live-Suche, dazu eine täglich aus PubMed kuratierte Studienauswahl mit
 deutschen Zusammenfassungen.
 
 Ein Angebot von **Monitor Versorgungsforschung** (eRelation AG – Content in Health, Bonn).
@@ -17,9 +17,9 @@ dort indexiert sind (92 Begriffe).
 
 | | |
 |---|---|
-| Datenbanken | 71 in 9 Rubriken |
-| Live-Suche | 34 |
-| Portal (feste URL) | 32 |
+| Datenbanken | 92 in 10 Rubriken |
+| Live-Suche | 40 |
+| Portal (feste URL) | 47 |
 | Lizenz nötig | 5 |
 | Suchglossar | 92 Begriffe |
 | Studienauswahl | täglich 6 Uhr aus PubMed, KI-kuratiert |

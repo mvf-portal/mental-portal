@@ -2329,10 +2329,12 @@ const CATS = [
    hinweis:"Diese Quellen liefern keine Studien, sondern die Versorgungswirklichkeit: was Träger, Fachverbände, Angehörige und Betroffene berichten — und die internationalen Programme, an denen sich der Umbau der Versorgung ausrichtet."},
   {id:"daten", h:200, num:"05", name:"Krankheitsdaten & Kassenreporte",
    hinweis:"Zahlen statt Studien: Diagnosehäufigkeit, Arbeitsunfähigkeitstage, Krankenhausfälle und Krankheitslast. Der Fehlzeiten-Report und die Kassenauswertungen sind die längsten deutschen Zeitreihen des Feldes."},
-  {id:"policy", h:338, num:"06", name:"Institutionen & Gesundheitspolitik (international)"},
-  {id:"openaccess", h:150, num:"07", name:"Open Access & Discovery"},
-  {id:"register", h:212, num:"08", name:"Studienregister & Preprints"},
-  {id:"volltext", h:100, num:"09", name:"Volltext beschaffen"},
+  {id:"sucht", h:24, num:"06", name:"Sucht & Suchthilfe",
+   hinweis:"Sucht wird in Deutschland getrennt von der uebrigen psychiatrischen Versorgung finanziert und erbracht: ambulante Beratungsstellen tragen die Kommunen und die Laender, die Entwoehnung zahlt die Rentenversicherung, den Entzug die Krankenkasse. Diese Rubrik sammelt die Stellen, die messen und dokumentieren, die Fachgesellschaften und Verbaende, die Praeventionsangebote sowie die europaeischen und amerikanischen Berichte."},
+  {id:"policy", h:338, num:"07", name:"Institutionen & Gesundheitspolitik (international)"},
+  {id:"openaccess", h:150, num:"08", name:"Open Access & Discovery"},
+  {id:"register", h:212, num:"09", name:"Studienregister & Preprints"},
+  {id:"volltext", h:100, num:"10", name:"Volltext beschaffen"},
 ];
 // === CATS-BLOCK-ENDE ===
 
@@ -2401,10 +2403,31 @@ const DB = [
   {c:"daten", n:"WIdO — Wissenschaftliches Institut der AOK", de:1, d:"Fehlzeiten-Report und Arzneimittelanalysen: die längste deutsche Zeitreihe zu psychischen Erkrankungen im Arbeitsleben.", t:"live", u:"https://www.wido.de/suche/?tx_kesearch_pi1%5Bsword%5D=%s"},
   {c:"daten", n:"IHME — Mental Disorders", d:"Krankheitslast im internationalen Vergleich, nach Land, Alter und Diagnose.", t:"portal", u:"https://www.healthdata.org/research-analysis/health-risks-issues/mental-health"},
 
-  // 06 — Institutionen & Gesundheitspolitik (international)
+  // 06 — Sucht & Suchthilfe
+  {c:"sucht", n:"PubMed mit Sucht-Filter", de:0, d:"Die Suche wird um die beiden MeSH-Begriffe fuer stoffgebundene und nicht stoffgebundene Abhaengigkeit erweitert.", t:"live", u:"https://pubmed.ncbi.nlm.nih.gov/?term=%s+AND+(%22Substance-Related+Disorders%22%5BMeSH%5D+OR+%22Behavior%2C+Addictive%22%5BMeSH%5D)"},
+  {c:"sucht", n:"IFT Institut fuer Therapieforschung", de:1, d:"Traeger des Epidemiologischen Suchtsurveys und der Deutschen Suchthilfestatistik, mit den Erhebungsberichten zum Konsum in der Bevoelkerung.", t:"live", u:"https://www.ift.de/?s=%s"},
+  {c:"sucht", n:"drugcom", de:1, d:"Das Informationsangebot des Bundesinstituts fuer Oeffentliche Gesundheit zu Substanzen, Wirkungen und Ausstiegsprogrammen.", t:"live", u:"https://www.drugcom.de/suche/?tx_solr%5Bq%5D=%s"},
+  {c:"sucht", n:"UNODC", de:0, d:"Das Buero der Vereinten Nationen fuer Drogen- und Verbrechensbekaempfung, Traeger des World Drug Report.", t:"live", u:"https://www.unodc.org/unodc/en/search.html?q=%s"},
+  {c:"sucht", n:"NIAAA", de:0, d:"Das US-Institut fuer Alkoholforschung, mit den Konsumdefinitionen und den Datenblaettern zum Alkoholkonsum.", t:"live", u:"https://www.niaaa.nih.gov/search?search=%s"},
+  {c:"sucht", n:"Deutsche Hauptstelle fuer Suchtfragen", de:1, d:"Der Dachverband der Suchthilfe, Herausgeberin des Jahrbuchs Sucht mit den Konsum- und Behandlungszahlen fuer Deutschland.", t:"portal", u:"https://www.dhs.de/"},
+  {c:"sucht", n:"Deutsche Gesellschaft fuer Suchtforschung und Suchttherapie", de:1, d:"Fachgesellschaft, Mittraegerin der Leitlinien zu alkohol- und tabakbezogenen Stoerungen und der Dokumentationsstandards.", t:"portal", u:"https://www.dg-sucht.de/"},
+  {c:"sucht", n:"Deutsche Beobachtungsstelle fuer Drogen und Drogensucht", de:1, d:"Die nationale Kontaktstelle zur EU-Drogenagentur, mit dem jaehrlichen Bericht zur Drogensituation in Deutschland.", t:"portal", u:"https://www.dbdd.de/"},
+  {c:"sucht", n:"Deutsche Suchthilfestatistik", de:1, d:"Die Routinedokumentation der ambulanten und stationaeren Suchthilfe, Grundlage der Zahlen zu Betreuungen und Abschluessen.", t:"portal", u:"https://www.suchthilfestatistik.de/"},
+  {c:"sucht", n:"Bundesbeauftragter fuer Sucht- und Drogenfragen", de:1, d:"Drogen- und Suchtbericht, Stellungnahmen zu Cannabisgesetz, Tabakwerbung und Alkoholpolitik.", t:"portal", u:"https://www.bundesdrogenbeauftragter.de/"},
+  {c:"sucht", n:"Kenn dein Limit", de:1, d:"Die Alkoholpraeventionskampagne des Bundesinstituts fuer Oeffentliche Gesundheit, mit den Evaluationsberichten.", t:"portal", u:"https://www.kenn-dein-limit.de/"},
+  {c:"sucht", n:"rauchfrei info", de:1, d:"Das Tabakausstiegsangebot des Bundesinstituts fuer Oeffentliche Gesundheit, mit Telefonberatung und Ausstiegsprogramm.", t:"portal", u:"https://www.rauchfrei-info.de/"},
+  {c:"sucht", n:"S3-Leitlinie alkoholbezogene Stoerungen", de:1, d:"Die Leitlinie zu Screening, Diagnose und Behandlung alkoholbezogener Stoerungen im AWMF-Register.", t:"portal", u:"https://register.awmf.org/de/leitlinien/detail/076-001"},
+  {c:"sucht", n:"EU-Drogenagentur", de:0, d:"Die frueere EMCDDA in Lissabon, mit dem Europaeischen Drogenbericht und den Laenderprofilen.", t:"portal", u:"https://www.euda.europa.eu/"},
+  {c:"sucht", n:"NIDA", de:0, d:"Das US-Institut fuer Drogenforschung, mit Forschungsberichten zu Opioiden, Cannabis und Behandlungsformen.", t:"portal", u:"https://nida.nih.gov/"},
+  {c:"sucht", n:"SAMHSA", de:0, d:"Die US-Behoerde fuer Sucht und psychische Gesundheit, Traegerin des National Survey on Drug Use and Health.", t:"portal", u:"https://www.samhsa.gov/"},
+  {c:"sucht", n:"Addiction", de:0, d:"Die Leitzeitschrift der Suchtforschung, Organ der Society for the Study of Addiction.", t:"portal", u:"https://onlinelibrary.wiley.com/journal/13600443"},
+  {c:"sucht", n:"Drug and Alcohol Dependence", de:0, d:"Zeitschrift mit Schwerpunkt auf klinischer und epidemiologischer Suchtforschung.", t:"portal", u:"https://www.sciencedirect.com/journal/drug-and-alcohol-dependence"},
+  {c:"sucht", n:"SUCHT", de:1, d:"Die deutschsprachige Fachzeitschrift, Organ der DG-Sucht, mit Arbeiten zur Suchthilfe in Deutschland.", t:"portal", u:"https://econtent.hogrefe.com/journal/suc"},
+
+  // 07 — Institutionen & Gesundheitspolitik (international)
   {c:"policy", n:"WHO IRIS", d:"Institutionelles Repositorium der WHO — Volltexte aller Berichte und Leitlinien.", t:"live", u:"https://iris.who.int/discover?query=%s"},
 
-  // 07 — Open Access & Discovery
+  // 08 — Open Access & Discovery
   {c:"openaccess", n:"Google Scholar", d:"Breite Suchmaschine für wissenschaftliche Literatur inkl. grauer Literatur & Zitationen.", t:"live", u:"https://scholar.google.com/scholar?q=%s", b:1},
   {c:"openaccess", n:"Semantic Scholar", d:"Discovery mit Zitationskontext (Allen Institute).", t:"live", u:"https://www.semanticscholar.org/search?q=%s&sort=relevance"},
   {c:"openaccess", n:"OpenAlex", d:"Offener Katalog von >250 Mio. Werken, Autoren & Institutionen.", t:"live", u:"https://openalex.org/works?filter=default.search%3A%s", b:1},
@@ -2415,7 +2438,7 @@ const DB = [
   {c:"openaccess", n:"Dimensions", d:"Publikationen, Förderung, Patente & klinische Studien vernetzt (Digital Science).", t:"live", u:"https://app.dimensions.ai/discover/publication?search_text=%s"},
   {c:"openaccess", n:"Zenodo", d:"Offenes Repositorium (CERN) für Artikel, Daten und Software.", t:"live", u:"https://zenodo.org/search?q=%s", b:1},
 
-  // 08 — Studienregister & Preprints
+  // 09 — Studienregister & Preprints
   {c:"register", n:"ClinicalTrials.gov", d:"Weltweit größtes Register klinischer Studien (NLM).", t:"live", u:"https://clinicaltrials.gov/search?term=%s", b:1},
   {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien — Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
   {c:"register", n:"Health Study Hub (NFDI4Health)", de:1, d:"Verzeichnis deutscher Studien der klinischen, epidemiologischen und Public-Health-Forschung, getragen vom DFG-Konsortium NFDI4Health. Führt auch laufende und unveröffentlichte Studien sowie deren Material: Fragebögen, Datenwörterbücher, Codebücher und Verfahrensanweisungen. Deutsche Titel sind enthalten. Achtung: Ein Leerzeichen wirkt dort als OR, nicht als AND.", t:"live", u:"https://health-study-hub.de/search?q=%s", b:1},
@@ -2423,7 +2446,7 @@ const DB = [
   {c:"register", n:"medRxiv", d:"Preprint-Server für die medizinischen & Gesundheitswissenschaften.", t:"live", u:"https://www.medrxiv.org/search/%s", b:1},
   {c:"register", n:"OSF", d:"Open Science Framework — Preprints, Daten, Code & Präregistrierungen.", t:"live", u:"https://osf.io/search/?q=%s"},
 
-  // 09 — Volltext beschaffen
+  // 10 — Volltext beschaffen
   {c:"volltext", n:"Nationallizenzen (DFG)", de:1, d:"DFG-finanzierte Lizenzen für Zeitschriftenarchive und E-Books. Privatpersonen mit Wohnsitz in Deutschland können sich kostenlos registrieren.", t:"live", u:"https://www.nationallizenzen.de/@@search?SearchableText=%s", b:0},
   {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI — über 50 Mio. Volltexte. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
   {c:"volltext", n:"Open Access Button", d:"Sucht frei zugängliche Fassungen und fordert sie bei Bedarf direkt beim Autor an. DOI oder Titel nach dem Öffnen eingeben.", t:"portal", u:"https://openaccessbutton.org/"},
@@ -2547,6 +2570,7 @@ const CHIPS = [
   "Wartezeit",
   "Psychotherapie",
   "Krisendienst",
+  "Sucht",
   "Zwangsbehandlung",
   "Suizidprävention",
   "mental health services",
