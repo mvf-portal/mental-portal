@@ -1,12 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://mental.m-vf.de/</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://mental.m-vf.de/studie/</loc><lastmod>2026-12-27</lastmod></url>
+<url><loc>https://mental.m-vf.de/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mental.m-vf.de/studie/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mental.m-vf.de/ausschreibungen.html</loc></url>
 <url><loc>https://mental.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://mental.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://mental.m-vf.de/studienfinder.html</loc></url>
 <url><loc>https://mental.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://mental.m-vf.de/zulassungen.html</loc></url>
+<url><loc>https://mental.m-vf.de/studie/43243330/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mental.m-vf.de/studie/43243294/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mental.m-vf.de/studie/43241469/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mental.m-vf.de/studie/43192450/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mental.m-vf.de/studie/43190374/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://mental.m-vf.de/studie/43050252/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://mental.m-vf.de/studie/43234923/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://mental.m-vf.de/studie/43233523/</loc><lastmod>2026-12-27</lastmod></url>
 <url><loc>https://mental.m-vf.de/studie/43230999/</loc><lastmod>2026-12-27</lastmod></url>
