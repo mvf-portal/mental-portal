@@ -2457,68 +2457,58 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "28. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "29. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Bipolar Disord", year:"2027", pmid:"43190374",
-    author:"Huber RS et al.", pubdate:"Feb. 2027",
-    added:"15.12.2026", doi:"10.1111/bdi.70214",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Suizidprävention bei bipolarer Störung: Lücken und Handlungsagenda der internationalen Fachgesellschaft",
-    sum:"Internationale Expertengruppe (Internationale Gesellschaft für bipolare Störungen) analysierte Versorgungslücken in der Suizidprävention bei bipolarer Störung und entwickelte eine Handlungsagenda für Klinik, Forschung und Implementation.",
-    result:"Identified key gaps: wenige BD-spezifische Risikoeinschätzungsinstrumente, unzureichende Integration von Perspektiven betroffener Menschen, unterentwickelte Interventionsstrategien an Übergängen zwischen Versorgungsstufen, Vernachlässigung von Jugendlichen und familiären Aspekten. Priorisierte Maßnahmen für kurz- und mittelfristige Umsetzung in verschiedenen Versorgungskontexten.",
-    transfer:"Internationale Expert*innenkonsensus; Schnittstellen-Probleme in multiplen Ländern relevant."
-  },
-  {
-    journal:"BMJ Open", year:"2026", pmid:"43243330",
-    author:"Hybelius J et al.", pubdate:"26.12.2026",
-    added:"26.12.2026", doi:"10.1136/bmjopen-2026-123246",
-    pubtype:["Journal Article", "Randomized Controlled Trial", "Comparative Study"], errata:[],
-    title:"Internetgestützte Expositionstherapie sparte Kosten und verbesserte Symptome bei körperlichen Belastungsstörungen",
-    sum:"Schwedische RCT mit 161 Patienten mit persistenten körperlichen Symptomen; Vergleich internetgestützter Expositionstherapie gegen Online-Gesundheitsförderung über 10 Wochen mit Kosteneffektivitätsanalyse.",
-    result:"Expositionstherapie war kostengünstiger (€−1.466 pro Patient aus gesellschaftlicher Perspektive) bei besseren Outcomes (absolute Risikoreduktion 0,21 für klinisch bedeutsame Besserung). Wahrscheinlichkeit der Kosteneffektivität bei €23.293/QALY: 69 %. In der Psychotherapie-Praxis ist dies eine Versorgungsstudie zu realisierbarer digitaler Behandlung.",
-    transfer:"Schweden, Versicherungssystem ähnlich deutschem; Primärversorgung mit ähnlichen Strukturen."
-  },
-  {
-    journal:"BMJ Open", year:"2026", pmid:"43243294",
-    author:"Woodward A et al.", pubdate:"26.12.2026",
-    added:"26.12.2026", doi:"10.1136/bmjopen-2026-126132",
-    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
-    title:"Naturgestützte Interventionen für psychisches Wohlbefinden in benachteiligtem Stadtteil",
-    sum:"Niederländische RCT-Protokoll mit 59 Bewohnern eines sozioökonomisch benachteiligten Viertels in Amsterdam (Alter ≥10 Jahre, schlechtes psychisches Wohlbefinden); Vergleich von Naturtherapie (Waldtherapie, Hortitherapie) versus Enhanced Care as Usual über 12 Wochen mit Messungen bis Woche 24.",
-    result:"Primärer Endpunkt: Psychische Belastung nach 24 Wochen. Sekundäre Outcomes: Wohlbefinden, Stress, Lebensqualität, Blutdruck, Einsamkeit, Naturverbundenheit. Mixed-Methods-Prozessevaluation geplant zur Bewertung von Dosierung, Fidelität, Akzeptabilität und Skalierbarkeit in einer Hochrisiko-Population.",
-    transfer:"Niederlande, vergleichbares Versicherungssystem; Fokus auf Prävention in benachteiligten Gruppen."
-  },
-  {
-    journal:"An Sist Sanit Navar", year:"2026", pmid:"43241469",
-    author:"Lozano-Muñoz N et al.", pubdate:"24.12.2026",
-    added:"25.12.2026", doi:"10.23938/ASSN.1186",
-    pubtype:["English Abstract", "Journal Article"], errata:[],
-    title:"Soziale Medien fördern Essstörungssymptome: Risiken unter angehenden Pflegefachpersonen",
-    sum:"Spanische Mischmetoden-Studie an 85 Pflegestudierenden im 1. Semester (83,53% weiblich, 18–19 Jahre); quantitativ: Eating Attitudes Test-26 und Social-Media-Nutzung; qualitativ: 3 Fokusgruppen mit 21 Studierenden.",
-    result:"12,9% der Studierenden erreichten EAT-26-Score ≥20 (Essstörungsrisiko). Fokusgruppen zeigten, dass Studierende soziale Medien als relevanten Faktor für Körperunzufriedenheit und emotionale Belastung durch Vergleichsprozesse und Internalisierung unrealistischer Körperideal wahrnahmen. Gleichzeitig erkannten sie Potenzial evidenzgestützter digitaler Inhalte.",
-    transfer:"Spanien, öffentliche Universität; Prävention in Hochrisiko-Gruppe zukünftiger Gesundheitsberufe."
-  },
-  {
-    journal:"J Psychiatr Res", year:"2026", pmid:"43192450",
-    author:"Andersen H et al.", pubdate:"22.11.2026",
-    added:"15.12.2026", doi:"10.1016/j.jpsychires.2026.11.034",
+    journal:"Early Interv Psychiatry", year:"2027", pmid:"43244442",
+    author:"Modak AS et al.", pubdate:"Jan. 2027",
+    added:"28.12.2026", doi:"10.1111/eip.70289",
     pubtype:["Journal Article"], errata:[],
-    title:"Psychische Belastung bei Lesben und Schwulen: drei- bis vierfach erhöhte Suizidrisiken",
-    sum:"Registergestützte Kohortenstudie an 1.492 Homosexuellen, 1.309 Bisexuellen und 53.135 Heterosexuellen in Dänemark zu Häufigkeit und Langzeittrends von psychischer Erkrankung und Suizidalität nach sexueller Orientierung.",
-    result:"Homosexuelle Frauen zeigten erhöhte Prävalenz psychischer Erkrankungen (adjustierte OR 1,56), Männer sogar 1,94. Bei Bisexuellen war die Quote deutlich höher (Frauen OR 2,54, Männer OR 2,27). Besonders dramatisch: gleichgeschlechtlich verheiratete Personen hatten ein drei- bis vierfach erhöhtes Suizidrisiko (Frauen aHR 3,82, Männer aHR 2,88). Die Disparitäten zeigen sich sowohl bei Prävalenz (seit 1969 erfasst) als auch bei Inzidenz bis 2024.",
-    transfer:"Dänemark, vergleichbares skandinavisches Versicherungssystem; Aussage zur Ungleichheit hochübertragbar."
+    title:"Hohe Dropout-Quote bei Erstpsychose in Ländern mit niedrigem Einkommen",
+    sum:"Retrospektive Kohortenstudie von 150 jungen Menschen (≤24 Jahre) mit Erstpsychose in Goa, Indien (2019–2023) zu Behandlungsmuster, Serviceengagement und Prädiktoren für Dropout.",
+    result:"Von 150 Patienten brachen 25,3% nach der Erstuntersuchung ab, 54,7% verblieben 6 Monate in Behandlung, 20% vollendeten 12 Monate. Dropout war signifikant assoziiert mit weiblichem Geschlecht, ländlichem Wohnort, niedrigerer Schulbildung, niedrigerem Sozialstatus, fehlender Krankheitseinsicht und Substanzkonsum (p&lt;0,05). 29,3% suchten zuvor Heiler auf, 27,3% erhielten mehrere Antipsychotika parallel.",
+    transfer:"Indien (LMIC), zeigt Versorgungslücken und Hürden beim Service-Engagement in Ländern ohne spezialisierte Early-Intervention-Strukturen."
   },
   {
-    journal:"Psychoanal Q", year:"2026", pmid:"43050252",
-    author:"Abel-Hirsch N", pubdate:"18.11.2026",
-    added:"18.11.2026", doi:"10.1080/00332828.2026.2757607",
-    pubtype:["Journal Article", "Historical Article"], errata:[],
-    title:"Psychoanalytische Versorgung: Generationenwechsel in der Rezeption von Bions Werk",
-    sum:"Theoretische Analyse der Rezeptionsgeschichte von Wilfred Bions psychoanalytischem Werk in der British Psychoanalytical Society London über drei Generationen; Bezug zur Implementierung neuer Ideen in etablierte Systeme.",
-    result:"Drei Generationen zeigen unterschiedliche Haltungen: Erste Generation lehntes Transformationen (1965) als mystisch ab; Zweite Generation kannte Bion als abwesende Präsenz; Dritte Generation (beschleunigt durch Complete Works) engagiert sich mit späteren Werken. Bions 1966er Papier zu Catastrophic Change beschreibt Mechanismen, wie disruptive Ideen und etablierte Systeme interagieren – zentral für Verständnis von Innovationen in psychischer Versorgung.",
-    transfer:"Theoretische Analyse psychoanalytischer Institution; Implementierungsdynamiken von Innovationen relevant für Versorgungskulturen."
+    journal:"Epidemiol Psychiatr Sci", year:"2026", pmid:"43244890",
+    author:"Richter D et al.", pubdate:"28.12.2026",
+    added:"28.12.2026", doi:"10.1017/S2045796026101292",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Behandlungsprävalenz steigt, Störungsprävalenz stabil – Versorgungslücken bleiben",
+    sum:"Theoretisches Modell zur Erklärung der Divergenz zwischen epidemiologischer Störungsprävalenz und Behandlungsprävalenz in hocheinkommenden Ländern, das soziokulturelle Faktoren auf Angebots- und Nachfrageseite berücksichtigt.",
+    result:"Die These: Erhöhte Behandlungsprävalenz wird primär durch soziokulturelle Faktoren (Stigma-Reduktion, Awareness-Kampagnen, Professionalisierung) bestimmt, nicht durch steigende Morbidität. Ausnahme: Jugendliche und junge Erwachsene zeigen erhöhte epidemiologische Prävalenz. Reine Versorgungsausweitung wird Behandlungsprävalenz nicht senken.",
+    transfer:"Deutsche und europäische Daten; Modell erklärt Mismatch zwischen Epidemiologie und Nachfrage nach Versorgung."
+  },
+  {
+    journal:"J Affect Disord", year:"2027", pmid:"43198749",
+    author:"Melo HAD et al.", pubdate:"15.03.2027",
+    added:"16.12.2026", doi:"10.1016/j.jad.2026.122873",
+    pubtype:["Journal Article", "Systematic Review", "Meta-Analysis", "Review"], errata:[],
+    title:"Soziale Unterstützung in CBT senkt Dropout bei peripartaler Depression",
+    sum:"Systematische Übersicht und Meta-Regressionsanalyse von 39 RCTs (38 Meta-analysiert mit 9006 Teilnehmenden) zu Effektivität einzelner CBT-Komponenten auf peripartale Depression und Dropoutrate.",
+    result:"Moderate Gesamteffektivität der CBT gegen Kontrolle (g=−0,75, 95%-KI −0,94 bis −0,56). Keine einzelne CBT-Komponente war signifikant mit größerer Symptomreduktion assoziiert. Soziale Unterstützung war mit niedrigerem Dropout assoziiert (RR=0,70, p=0,002). Gesundheitsedukation war mit niedrigeren, Relaxation mit höheren Depressionssymptomen bei Follow-up verbunden (verlor Signifikanz in Sensitivitätsanalysen).",
+    transfer:"Internationale Daten, vergleichbar mit deutschen psychotherapeutischen Fachstandards."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43247772",
+    author:"Ali N et al.", pubdate:"11.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.1972566",
+    pubtype:["Journal Article"], errata:[],
+    title:"Strukturelle Barrieren beim Zugang zu Versorgung für junge Menschen aus Minderheitsgruppen",
+    sum:"Qualitative Studie mit 77 jungen Menschen, 39 Eltern und 14 Fachkräften zu Barrieren beim Zugang zu Versorgung und Strategien zur Verbesserung der Versorgung psychisch erkrankter junger Menschen aus ethnischen Minderheitsgruppen in Luton während und nach COVID-19.",
+    result:"Identifiziert wurden Stigma, Geschlechternormen, Religiosität, mangelndes Wissen, Personalmangel, Misstrauen und Sprachhindernisse als verschränkte strukturelle und soziokulturelle Barrieren. Empfohlen wurden kulturell angepasste Versorgung, Sprachunterstützung, gemeinschaftliche Zusammenarbeit und Mitwirkung von Vertrauenspersonen in der Gemeinde und Religionsgemeinschaften.",
+    transfer:"England, NHS Foundation Trust, zeigt Versorgungslücken bei Migranten und Minderheiten."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43248028",
+    author:"Thylstrup B et al.", pubdate:"11.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.1968293",
+    pubtype:["Journal Article"], errata:[],
+    title:"Behandlungsbeginn verzögert sich jahrelang durch Scham und fehlende Früherkennung",
+    sum:"Qualitative Studie mit 30 Interviews (20 männlich, 10 weiblich) von Jugendlichen und jungen Erwachsenen in Opioidbehandlung in Dänemark (Oktober 2023–März 2025) zu Barrieren für frühes Hilfesuchen und Übergängen in Versorgung.",
+    result:"Hilfesuchen verzögert sich durch Scham, Stigma und mangelndes Wissen über Behandlung. Auslöser sind nicht einzelne Ereignisse, sondern Jahre akkumulierender Konsequenzen (Überdosen, Beziehungsverluste, Lebenskrisen). Bezugspersonen spielen Schlüsselrolle. Verpasste Chancen für Früherkennung across Services. Empfohlen: Stigmareduktion, Sozialunterstützung, Transparent Behandlungsoptionen, schneller Zugang, Overdosissprävention.",
+    transfer:"Dänemark, vergleichbares skandinavisches System; identifiziert System-Lücken beim Zugang zur Suchtbehandlung."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2529,7 +2519,7 @@ const RADAR_STAND = "28.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#mental";
 const RADAR_EIGENES = 11;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31", "2027-01-07", "2027-01-07", "2027-01-29", "2027-01-08"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-11", "2027-01-20", "2027-01-08", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05", "2027-02-09"], [], []];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-29", "2027-02-11"], ["2027-01-14"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-03-05"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-03-05", "2027-02-10", "2027-02-09", "2027-02-26", "2027-01-08"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2543,7 +2533,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "28.12.2026";
+const NEWS_STAND = "29.12.2026";
 const NEWS = [
   {titel:"GDG-Podcast zur Kinder- und Jugendpsychiatrie „ECHT BESONDERS!?“", datum:"2026-12-17", url:"https://www.monitor-versorgungsforschung.de/news/gdg-podcast-zur-kinder-und-jugendpsychiatrie-echt-besonders/"},
   {titel:"FinanzKommission Gesundheit: bvvp warnt vor Hürden in der Psychotherapie", datum:"2026-12-16", url:"https://www.monitor-versorgungsforschung.de/news/finanzkommission-gesundheit-bvvp-warnt-vor-huerden-in-der-psychotherapie/"},
