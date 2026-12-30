@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43253423",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Aguilar Ticona JP et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1371/journal.pone.0356311",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Brasilien, aber Versorgungsplanung-Muster relevant für Deutschland bei steigenden ASD-Diagnosen",
+  "title": "Autismus-Neudiagnosen überlasten Rehabilitationsdienste stärker als erwartet",
+  "sum": "Retrospektive Längsschnittstudie von 2.123 Kindern in Rehabilitationszentrum Salvador, Brasilien 2017–2026 zu Folgen der steigenden ASD-Prävalenz für Servicekapazität.",
+  "result": "ASD-Neuaufnahmen stiegen 30,2% jährlich bis 2023, Kinder mit Autismus blieben 2,9x länger in Betreuung als Vergleichsgruppe (aHR 0,35, 95%-KI 0,30–0,40, p<0,001), was kumulative Nachfrage trotz sinkender Neuaufnahmen erhöhte.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43248635",
+  "journal": "Health Hum Rights",
+  "year": "2026",
+  "author": "Moreira MT et al.",
+  "pubdate": "Dez. 2026",
+  "added": "28.12.2026",
+  "doi": "",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review"
+  ],
+  "errata": [],
+  "transfer": "Portugal+Brasilien, zeigt strukturelle Versorgungslücken übertragbar auf Deutschlands Geburtshilfe",
+  "title": "Autistische Frauen werden in Geburtshilfe systematisch benachteiligt",
+  "sum": "Scoping Review nach Joanna-Briggs-Methodik von 7 Studien zu strukturellen Barrieren im Zugang zu Reproduktions- und Perinatalversorgung für autistische Menschen.",
+  "result": "Identifizierte Barrieren waren überwiegend strukturell: unzugängliche Kommunikation, sensorisch-feindselige Kliniken, Stigma-Angst, fehlende Reasonable Adjustments und starre Servicemodelle; führten zu gemeidem Zugang und reduzierter Partizipation an Entscheidungen; nur 1 Studie zu Abbruchzugang.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43247737",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Zhou XH et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.1972242",
+  "pubtype": [
+   "Journal Article",
+   "Meta-Analysis",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Globale Metaanalyse, Pflegekräfte als vulnerable Gruppe mit hohem versorgungsrelevantem Interesse",
+  "title": "Positive Psychologie reduziert Burnout und Stress bei Pflegekräften",
+  "sum": "Metaanalyse von 16 randomisierten Studien (1.279 Teilnehmer) zur Wirkung von Positiver-Psychologie-Interventionen auf psychische Gesundheit von Pflegekräften.",
+  "result": "Positive-Psychologie-Interventionen verbesserten Resilienz (SMD = 0,94), Wohlbefinden (SMD = 1,72) und reduzierten Burnout (SMD = -2,38) und Stress (SMD = -1,06) im Vergleich zu Kontrollen, allerdings mit geringer Evidenzsicherheit.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43247212",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Wang X et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.1934112",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Frage nach Versorgungspräferenzen übertragbar auf Systeme ohne spezialisierte Heimpflege",
+  "title": "Kognitiv beeinträchtigte Ältere wünschen sich wöchentliche Heimbesuche statt Institutionen",
+  "sum": "Discrete-Choice-Experiment mit 351 älteren Erwachsenen mit kognitiven Beeinträchtigungen zur Ermittlung von Präferenzen für gemeindenahe Dienste (Häufigkeit, Ort, Anbieter).",
+  "result": "Präferenz für wöchentliche ambulante berufliche Unterstützung im Haushalt, wöchentliche ärztliche Versorgung und häufige (≥4x/Woche) gemeindenahe professionelle soziale Unterstützung; alle bevorzugten kostengünstige Optionen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43244635",
+  "journal": "Psychiatriki",
+  "year": "2026",
+  "author": "Housos M et al.",
+  "pubdate": "16.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.22365/jpsych.2026.005",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Griechenland, vergleichbare europäische Gesundheitssysteme und schulische Rahmenbedingungen",
+  "title": "ABA-Therapie verbessert Verhalten und Kommunikation von Autismus-Kindern",
+  "sum": "Querschnittsstudie mit 230 griechischen Eltern von Kindern mit ASD zu Wahrnehmung und Effektivität von Applied Behavior Analysis (ABA).",
+  "result": "Eltern berichteten über Verbesserungen in motorischen Fertigkeiten (M=2,33), Verhaltensfertigkeiten (M=2,47), Lernfähigkeit (M=2,04); ABA effektiv bei Kommunikation, sozialen Fähigkeiten und Verringerung aggressiven Verhaltens in Schule und Alltag.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43148448",
+  "journal": "Gac Sanit",
+  "year": "2026",
+  "author": "Cano-González Y et al.",
+  "pubdate": "07.12.2026",
+  "added": "07.12.2026",
+  "doi": "10.1016/j.gaceta.2026.102689",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien, vergleichbare südeuropäische Sozialverhältnisse und Wohnungsmarktdruck",
+  "title": "Wohnungslosigkeit verdoppelt psychische Belastung junger Männer",
+  "sum": "Querschnittstudie der Barcelona Health Survey 2021–2022 zu Assoziation zwischen Wohnungssicherheit und psychischer Gesundheit bei 1.050 Erwachsenen (20–39 Jahre) anhand GHQ-12.",
+  "result": "Männer ab 30 Jahren, die in Wohnprojekten mit Fremden leben und Wohnungsinsicherheit erleben, zeigten 2,46-fach erhöhtes Risiko für psychische Belastung (95%-KI: 1,36–4,44); Assoziation bei Frauen nicht signifikant.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43248028",
   "journal": "Front Public Health",
   "year": "2026",
