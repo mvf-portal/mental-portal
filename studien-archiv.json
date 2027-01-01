@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43257511",
+  "journal": "Zh Nevrol Psikhiatr Im S S Korsakova",
+  "year": "2026",
+  "author": "Neznanov NG et al.",
+  "pubdate": "2026",
+  "added": "30.12.2026",
+  "doi": "10.17116/jnevro2026126121100",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "English Abstract"
+  ],
+  "errata": [],
+  "transfer": "Russland, Osteuropa; andere Finanzierung und Arzneimittelverfügbarkeit, aber Versorgungsmuster informativ",
+  "title": "Einsatz von Antidepressiva in Russland: Esciotalopram bevorzugt, aber Therapiewechsel häufig",
+  "sum": "Multizentrisches Querschnitts-Survey (REVERS, 2024) mit 463 Fachleuten und 4.581 Patienten (18–55 Jahre): Behandlungsmuster von Depressionen und Angststörungen in der Praxis von Psychiatern und Neurologen.",
+  "result": "Frauen 65,4 %, Männer 34,6 %, Medianalter 37 Jahre. 74 % der Psychiater und 69 % der Neurologen sahen Bedarf für Therapiekorrektur. Von diesen: 48,9 % (Psychiater) und 46,5 % (Neurologen) Wechsel wegen Unwirksamkeit, 24,6 % und 24,9 % wegen Nebenwirkungen, 31,9 % und 30,9 % Dosisanpassung. Escitalopram war Mittel der Wahl (74,5 % und 84,3 %).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43256884",
+  "journal": "J Glob Health",
+  "year": "2026",
+  "author": "Rudan D et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.7189/jogh.16.04289",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Sub-Sahara-Afrika; globale Rahmenausreißer, aber Prävention und Früherkennung bei Migranten relevant",
+  "title": "Schnelle gesellschaftliche Umbrüche in Afrika gefährden psychisches Wohlbefinden junger Menschen",
+  "sum": "Narrative Übersichtsarbeit: Wie Urbanisierung, Migrationsdruck, digitale Umwälzung, Klimastress und Schwächung von Gemeinschaftsnetzwerken in Subsahara-Afrika zu psychischem Distress führen, insbesondere bei Jugendlichen.",
+  "result": "Schnelle Übergänge disrumpen Identität, Zugehörigkeitsgefühl und soziale Unterstützung, bevor neue Integrationsformen etabliert sind. Psychische Erkrankung eskaliert durch Mangel an Mental-Health-Services. Politik muss über Gesundheitswesen hinaus: Arbeitsmarkt, Bildung, Stadtplanung, Migration, Klima erfassen.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43246331",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Kerekes N et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fpubh.2026.1989093",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden, ähnliche Sicherungs- und Rehabstrukturen, kleine Stichprobe begrenzt Übertragbarkeit",
+  "title": "Trauma-adaptierte Yoga verbesserte Selbstgerichtetheit bei Frauen in forensischer Psychiatrie",
+  "sum": "Qualitative Fallstudie mit 6 Frauen in schwedischen forensischen Psychiatrieeinheiten: Effekte von 10 Wochen Trauma-adaptierter Yoga neben Regelbehandlung auf psychisches Wohlbefinden und Selbstgerichtetheit.",
+  "result": "In 4 von 5 Frauen, die das Programm abschlossen, sank negative Affektivität um 5–25 %, Selbstgerichtetheit stieg um 5–19 %. Ergebnisse variierten erheblich je nach Komplexität, Trauma und persönlichen Ressourcen. Person-zentrierte Behandlung erforderlich.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43243326",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Arslan Kilciler CD et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1136/bmjopen-2026-125607",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, Österreich, Schweiz, Türkei; strukturvergleichbar, aber Ergebnisse noch ausstehend",
+  "title": "Soziale Gesundheit und Ungleichheit bei seltenen Demenzen: Reviewprotokoll",
+  "sum": "Protokoll einer systematischen Übersicht (noch nicht abgeschlossen): Wie intersektionale Faktoren (Geschlecht, Migration, Armut) den Zugang zu Diagnose und Behandlung bei frontotemporaler, Lewy-Body- und vaskulärer Demenz beeinflussen, über DACH- und türkische Gesundheitssysteme hinweg.",
+  "result": "Protokoll liegt vor, Ergebnisse stehen aus (Datenbeschaffung bis Juni 2026 abgeschlossen). Ziel: Evidenzsynthese zu Versorgungslücken und strukturellen Barrieren für marginalisierte Gruppen bei seltenen Demenzen.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43211663",
+  "journal": "Lancet Planet Health",
+  "year": "2026",
+  "author": "Huebner GM et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.1016/j.lanplh.2026.101561",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "England, NHS-Daten, übertragbar auf deutsche Krisentelefone und Telefonseelsorgen",
+  "title": "Hitzebelastung erhöht Inanspruchnahme von Mental-Health-Hotlines um 9 %",
+  "sum": "Analyse von 1,9 Millionen Anrufen bei 25 englischen NHS-Krisentelefonen zwischen Mai 2020 und September 2023: Assoziation zwischen Tagestemperatur und Anruferaufkommen.",
+  "result": "Bei der 99. Temperaturperzenile (22,6°C) war das relative Risiko für Hotline-Anrufe 1,092 (95%-KI 1,066–1,118), entsprechend 9 % Anstieg. Bei der 90. Perzentile (20,6°C) 1,076 (1,056–1,095). Der kumulative Wärmeeffekt war höchst nach drei Tagen Verzögerung. Zusätzliche mentale Unterstützung an heißen Tagen notwendig.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43192054",
+  "journal": "JMIR Res Protoc",
+  "year": "2026",
+  "author": "Söker MS et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.2196/98346",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial Protocol"
+  ],
+  "errata": [],
+  "transfer": "Deutschland (Düsseldorf, Heidelberg), direkt auf deutsches Sektorensystem übertragbar",
+  "title": "Digitales Blended-Care-Training zur Persönlichkeitsfunktion bei Depression: deutsches Pilotprojekt",
+  "sum": "Multizentrisches RCT-Protokoll (Deutschland): 43 Patienten mit Depression und Persönlichkeitsdysfunktion randomisiert zu PERFUNC (Web-App mit 5 Modulen + tägliches Monitoring + 3 Videositzungen nach Entlassung) oder Behandlung wie üblich, gemessen über 12 Wochen nach Entlassung.",
+  "result": "Protokoll, Ergebnisse erwartet 2027. Rekrutierung und Datenerfassung abgeschlossen Ende Oktober 2026. Design: Machbarkeit, Akzeptabilität, vorläufige Wirksamkeit auf depressive Symptome und Persönlichkeitsfunktion. Ziel: Rückfallrisiko in Population mit hohem klinischem Bedarf senken.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43254594",
   "journal": "East Asian Arch Psychiatry",
   "year": "2026",
