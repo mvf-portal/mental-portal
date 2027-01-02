@@ -2462,7 +2462,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "2. Jan. 2027, 05:00 Uhr";
+const SNAP_DATE = "2. Jan. 2027, 05:24 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2474,6 +2474,56 @@ const STUDIES = [
     sum:"Beschreibung der Entwicklung und des Betriebs eines in Gemeindesettings eingebetteten psychiatrischen Dienstes für Angehörige von Risikogruppen in Nova Scotia.",
     result:"Das Programm versorgte 271 Personen durch Gemeindeambulanzen und 431 weitere durch einen Schnellstabilisierungsdienst. Die Studie dokumentierte Aufbau und Betrieb, stellte aber keine Verbesserungen in Vertrauen, kultureller Sicherheit, klinischen Ergebnissen oder Chancengleichheit fest und fordert formale Evaluationen.",
     transfer:"Kanada, ähnlicher Versorgungsauftrag; Limitationen bei Ärztinnen-Kapazität und Kontinuität übertragbar"
+  },
+  {
+    journal:"Geriatr Gerontol Int", year:"2027", pmid:"43254772",
+    author:"Wang K et al.", pubdate:"Jan. 2027",
+    added:"29.12.2026", doi:"10.1111/ggi.70966",
+    pubtype:["Journal Article"], errata:[],
+    title:"Multimedikation erhöht Demenzrisiko – Antihypertensiva und Hypnotika zeigen unterschiedliche Effekte",
+    sum:"Prospektive Kohortenstudie mit 7.091 älteren Japanern (ab 65 Jahre, 2010–2022) untersuchte, ob Multimedikation (≥5 Arzneien) und einzelne Arzneiklassen mit Demenzinzidenz assoziiert sind.",
+    result:"Multimedikation war mit erhöhtem Demenzrisiko verbunden (HR=1,26, KI 1,11–1,43). Stratifiziert nach Arzneiklasse: Multimedikation ohne Antihypertensiva HR=1,66 (KI 1,33–2,06), mit Antihypertensiva HR=1,24 (KI 1,02–1,50); Hypnotika-Kombination zeigten höheres Risiko (HR=1,51, KI 1,23–1,86). Signifikante Unterschiede für Antihypertensiva und Hypnotika (p&lt;0,05), nicht für Anxiolytika.",
+    transfer:"Japan vergleichbar; Polypharmazie-Management und Arzneimittel-Deprescribing sind versorgungsrelevant"
+  },
+  {
+    journal:"Int J Qual Stud Health Well-being", year:"2027", pmid:"43265430",
+    author:"Alfayez H", pubdate:"31.12.2027",
+    added:"01.01.2027", doi:"10.1080/17482631.2026.2785175",
+    pubtype:["Journal Article"], errata:[],
+    title:"Selbstdiagnose in der Psychiatrie-Ausbildung: Kulturelle und religiöse Kontexte in Saudi-Arabien",
+    sum:"Qualitative Studie mit 8 weiblichen postgradualen Psychologie- und Pflegefachschülerinnen in Saudi-Arabien explorierte, wie sie Selbstdiagnose während der Fachausbildung interpretieren und verstehen.",
+    result:"Fünf Themen: (1) Ausbildung erweiterte Verständnis von Ursachen psychischer Krankheit und reinterpretiertete frühere Erfahrungen; (2) Immersion in klinisches Material erweiterte Diagnostik auf sich selbst und nahe Personen; (3) Trainierende wendeten Wissen unterschiedlich an – von direktem Symptom-Matching bis Reflexion; (4) religiöse Erklärungen, Familienerwartungen und Stigma formten Verständnis von Distress und Hilfesuche; (5) unterschiedliche Sichtweisen auf Nutzen vs. Risiko persönlicher Erfahrung für professionelle Identität.",
+    transfer:"Saudi-Arabien; reflexive klinische Praxis und kulturelle Sensibilisierung in Fachkräfte-Ausbildung grundsätzlich relevant"
+  },
+  {
+    journal:"Womens Health (Lond)", year:"2026", pmid:"43253046",
+    author:"Lombardi BN et al.", pubdate:"29.12.2026",
+    added:"29.12.2026", doi:"10.1177/17455057261520691",
+    pubtype:["Journal Article"], errata:[],
+    title:"Fragmentierte Perinatalversorgung in US-Fachkliniken: Nur 19% bieten integrierte Behandlung",
+    sum:"Querschnittsumfrage von 126 US-amerikanischen Sucht- und Psychiatrie-Kliniken mit Perinatalprogram midentifizierte mittels Latenter Klassenanalyse drei Service-Modelle für Schwangere und postpartale Frauen.",
+    result:"Drei Modelle identifiziert: Limited Services (65,9%, Basis-Angebote), Behavioral Health Intensive Services (15,1%, extensive psychosoziale Dienste, aber limitierte Perinatalmedizin), Comprehensive Perinatal Care (19,1%, integriert medizinisch-psychiatrisch). Höhere Perinatal-Patientenzahl, Medicaid- und Privatversicherungs-Akzeptanz assoziiert mit umfassenderer Versorgung. Finanzierungsmechanismen prägten Leistungsspektrum.",
+    transfer:"USA; Finanzierungsbarrien bei fragmentierter psychisch-somatischer Frauenversorgung auch europäisch relevant"
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43260020",
+    author:"Chen G", pubdate:"16.12.2026",
+    added:"31.12.2026", doi:"10.3389/fpubh.2026.2050898",
+    pubtype:["Journal Article", "Observational Study"], errata:[],
+    title:"Filmmusik und Wohlbefinden: Emotionsregulation als Vermittler bei Jugendlichen",
+    sum:"Prospektive Kohortenstudie mit 1.770 chinesischen Schülern über ein akademisches Jahr prüfte, ob Film- und Musikerleben über Emotionsregulation und Peer-Verbundenheit mit Wohlbefinden und Angst/Depression assoziiert ist.",
+    result:"Höheres Film-Musik-Erleben sagte ein WHO-5-Wohlbefinden um etwa 1 Punkt höher voraus (β=0,062, KI 0,034–0,089), vermittelt über Emotionsregulation (indirekter Effekt &lt;0,25 Punkte). Die Assoziation war klein, expositionsabhängig und sensitive gegenüber Confounding – kausale Aussagen erfordern RCTs.",
+    transfer:"China; hypothesengenerierend, braucht Vergleichsstudien außerhalb schulischer Settings"
+  },
+  {
+    journal:"Behav Ther", year:"2026", pmid:"43263555",
+    author:"O'Cleirigh C et al.", pubdate:"17.09.2026",
+    added:"31.12.2026", doi:"10.1016/j.beth.2026.09.005",
+    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
+    title:"Trauma-fokussierte CBT reduziert Infektionsrisiko bei MSM mit Missbrauchsgeschichte",
+    sum:"RCT mit 190 MSM ohne HIV, aber Missbrauchshistorie und unsicheren Sexualpraktiken testete CBT-TSC gegen Supportive Psychotherapy zur Reduktion kondomlosen Verkehrs und Traumasymptomen.",
+    result:"Beide Gruppen zeigten 3-Monats-Reduktion kondomloser Akte um 0,48 (KI –0,87 bis –0,10, p=0,01). CBT-TSC führte zu stärkerer Traumasymptom-Reduktion (b=–0,39, KI –0,63 bis –0,16, p=0,01) und bei PTBS-Diagnose zu signifikant größerer Besserung (b=–0,64, KI –1,02 bis –0,26, p=0,001); Effekte über 12 Monate persistierend.",
+    transfer:"USA; Prinzip der integrierten trauma- und sexualgesundheitlichen Beratung europaweit übertragbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2488,7 +2538,7 @@ const RADAR_FRISTEN = [["2026-12-31"], [], ["2027-01-07", "2027-02-11"], [], [],
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "01.01.2027";
+const ZUL_STAND = "02.01.2027";
 const ZUL_EIGENE = 2;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
